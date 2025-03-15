@@ -1,1 +1,4 @@
-Welcome to the volunteer wiki!
+Date & Time:
+Attendees:
+Topics Discussed:
+Action Items:
