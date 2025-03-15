@@ -1,4 +1,4 @@
-Date & Time:
-Attendees:
-Topics Discussed:
-Action Items:
+** Date & Time:
+* Attendees:
+* Topics Discussed:
+* Action Items:
