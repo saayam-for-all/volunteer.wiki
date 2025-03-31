@@ -1,14 +1,26 @@
-### Date & Time:
-* Attendees:
-* Topics Discussed:
-* Action Items:
+# Welcome to the Volunteer Microservices Wiki!  
 
- Meeting #1 - MOM 
-Date & Time:
-March 19, 2025 @4pm PST 
+**Purpose:**  
+This page is designed to document weekly check-in updates where team members share what they worked on, what they are working on, and any blocks they’re facing, keeping everyone aligned, improving collaboration, and removing roadblocks to ensure smooth progress and project transparency.
+
+---
+
+## Table of Contents  
+- Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.   
+
+---
+
+<details>
+<summary>March 19, 2025 @4pm PST</summary>
+
+### Time:  
+- 11 AM - 11:20 AM (20 minutes) 
+
+### Meeting Lead:  
+- Dattatreya Badugu
 
 Attendees:
-Rao Bhethanabotla, Kavyasree Bommakanti, Sai Charan Reddy, Chirayu Sanghvi, Dattatreya Badugu
+Rao Bhethanabotla, Kavyasree Bommakanti, Sai Charan Reddy, Chirayu Sanghvi.
 
 Topics Discussed:
 * Issue #46 / PR #60 – Dual DB Support Based on User Location
