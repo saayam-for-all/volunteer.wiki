@@ -10,6 +10,37 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+<summary>April 9, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 4:30 PM PST (30 minutes) 
+
+### Meeting Lead:  
+- Dattatreya Badugu
+
+Attendees: Amulya Jampala, Ramya Udathaneni, Sreeja Tudhigeni, Pruthvi Raj, Dattatreya Badugu.
+
+Topics Discussed: 
+* EU database credentials not working (Issue #65): Blocking testing for EU scenarios.
+* Amulya and Ramya are close to completing implementation; waiting for EU DB access to complete testing.
+* Amulya demonstrated file upload controller for the volunteer service:
+- Multipart file handling,User & Volunteer validation, AWS S3 bucket storage logic, PostgreSQL DB integration, 
+
+* Course config CORS issue (Issue #68) causing API failures from web app:
+* Ramya implemented config fix; waiting on Rashmi to test.
+* Task coordination for Sreeja (Request Backend team) – waiting for assignment since no current issues assigned.
+* Issue #69: Pruthvi is actively working on it without blockers.
+
+Action items:
+* Dattatreya will investigate and clarify the requirements for unassigned or unclear Kanban issues (#7, #8, #48), and assign them to Sreeja, Ramya, or Prudhvi as appropriate.
+* Dattatreya will confirm with Uma or Mina about the status and technical details of issue #48 ("Skills Master Table") to assign it correctly.
+* Ramya will wait for Rashmi’s confirmation to verify if the CORS configuration fix (Issue #68) works correctly in the volunteer microservice.
+* Amulya & Ramya will pick up a new backend Java task from the backlog while waiting for EU database resolution.
+* Sreeja will be assigned a backend task once the task details (created by Mina) are clarified.
+* Prudhvi will continue working on Issue #69, and will reach out to Shefali for potential collaboration or code review coordination.
+
+
+<details>
 <summary>April 2, 2025 @4pm PST</summary>
 
 ### Time:  
