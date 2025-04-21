@@ -20,12 +20,12 @@ This page is designed to document weekly check-in updates where team members sha
 
 **Attendees: Rao K Bhethanabotla, Amulya Jampala, Ramya Udathaneni, Sheffali Rawat, Sreeja Tudhigeni, Pruthvi Raj, Dattatreya Badugu.**
 
-**Topics Discussed: **
+**Topics Discussed:**
  
 * API for Address Availability Status
 * Sheffali described her API that checks whether a user's address is available. It uses address_line_1 from the Users table to return a status: “Y” or “N”. She needs to expose this via API Gateway.
 
-*** Architecture and Flow of Volunteer Onboarding**
+**Architecture and Flow of Volunteer Onboarding**
 * Rao walked through how a new user signs up using AWS Cognito, receives an OTP, and gets inserted into the DB. Later, their interaction with the frontend moves them through a multi-step “Volunteer Wizard.”
 
 **Application vs Enterprise Roles**
@@ -65,12 +65,16 @@ Includes org name, type (non-profit/for-profit), email, URL, address with countr
 
 • JWT Group Data Not Available in Backend:
 The team is not currently extracting group info (e.g., volunteer, beneficiary) from the JWT claims. This is critical to distinguish users in API calls.
+
 • Frontend Validation Gaps:
 Mandatory fields like address and gender are not validated during volunteer sign-up. This leads to incomplete profiles and impacts data mapping.
+
 • Missing Logging & Null Handling in Backend Methods:
 Ramya and others were asked to include @NotNull annotations and proper error handling, along with debug-level log statements.
+
 • Dynamic Debugging in Kubernetes Not Implemented:
 Rao explained that eventually developers should know how to connect IDEs to live K8s containers for dynamic debugging, which the current team lacks.
+
 • Lack of Observability Tooling:
 No integration yet for tracing tools (Zipkin, Sleuth, AWS X-Ray), which are essential for identifying performance issues in distributed systems.
 
