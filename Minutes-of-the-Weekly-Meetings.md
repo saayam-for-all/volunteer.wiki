@@ -13,6 +13,101 @@ This page is designed to document weekly check-in updates where team members sha
 <summary>April 9, 2025 @4pm PST</summary>
 
 ### Time:  
+- 4 PM - 5:00 PM PST (1 Hour) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees: Rao K Bhethanabotla, Amulya Jampala, Ramya Udathaneni, Sheffali Rawat, Sreeja Tudhigeni, Pruthvi Raj, Dattatreya Badugu.**
+
+**Topics Discussed: **
+ 
+* API for Address Availability Status
+* Sheffali described her API that checks whether a user's address is available. It uses address_line_1 from the Users table to return a status: “Y” or “N”. She needs to expose this via API Gateway.
+
+*** Architecture and Flow of Volunteer Onboarding**
+* Rao walked through how a new user signs up using AWS Cognito, receives an OTP, and gets inserted into the DB. Later, their interaction with the frontend moves them through a multi-step “Volunteer Wizard.”
+
+**Application vs Enterprise Roles**
+* Rao explained AWS Cognito is for application users and IAM is for enterprise users.
+* Users are automatically placed in groups like “beneficiary” upon sign-up.
+* Volunteers are promoted from the beneficiary group.
+* Admin and Super Admin roles are tied to enterprise-level users.
+
+**JWT Token and Data Flow**
+* JWT tokens include claims like userId and groups. The frontend sends this JWT to the API Gateway. Gateway validates and then invokes Lambda functions that serve backend services like the volunteer microservice.
+
+**Debugging and Logging Standards**
+* Rao explained the need for robust logging. Developers should log inputs received from the frontend, especially during debugging.
+* Ramya was asked to add @NotNull checks for parameters in methods.
+* Rao reviewed the use of SLF4J and suggested exploring more advanced tracing tools like Zipkin, Sleuth, Micrometer, and AWS X-Ray.
+
+
+* Ramya demoed the Volunteer Wizard end-to-end.
+Steps include: Terms acceptance, government ID upload (saved in S3 and backend), skill selection, availability entry.
+
+**New Frontend-Backend Requirements for Volunteer Flow: **
+* Rao requested enforcing mandatory validations on fields: Date of Birth, Gender, Street Address 1, State, and Zip code.
+* Preferences like secondary language, email, or phone will be moved to a new “Preferences” tab.
+
+*** Continuing Wizard from Saved State:**
+Amulya shared that backend already supports resuming from the step the user last left off (tracked via promotion_wizard_stage), but frontend integration is pending.
+
+*** New Task - Uploading Profile Picture :**
+After the volunteer flow, the next task will be allowing users to upload their profile image.
+This is similar to the gov. ID file flow and can reuse the same S3 upload logic.
+
+*** New Task - Organization Details Page for Beneficiaries:**
+Rao assigned Dattatreya and Abhinav to work on capturing an organization's data from the logged-in user.
+Includes org name, type (non-profit/for-profit), email, URL, address with country.
+
+**Challenges / Roadblocks**
+
+• JWT Group Data Not Available in Backend:
+The team is not currently extracting group info (e.g., volunteer, beneficiary) from the JWT claims. This is critical to distinguish users in API calls.
+• Frontend Validation Gaps:
+Mandatory fields like address and gender are not validated during volunteer sign-up. This leads to incomplete profiles and impacts data mapping.
+• Missing Logging & Null Handling in Backend Methods:
+Ramya and others were asked to include @NotNull annotations and proper error handling, along with debug-level log statements.
+• Dynamic Debugging in Kubernetes Not Implemented:
+Rao explained that eventually developers should know how to connect IDEs to live K8s containers for dynamic debugging, which the current team lacks.
+• Lack of Observability Tooling:
+No integration yet for tracing tools (Zipkin, Sleuth, AWS X-Ray), which are essential for identifying performance issues in distributed systems.
+
+
+**Action Items: **
+
+1. Expose API through Gateway (Sheffali):
+Finish exposing the API that checks address availability. This should return promotion_wizard_stage and address_status for the provided userId.
+2. Add Group Claim Extraction Logic:
+Update the backend (volunteer microservice) to extract the user's group from JWT claims so we can personalize logic based on the role (volunteer, steward, etc.).
+
+3. Start Work on Profile Picture Upload Task:
+Similar to volunteer gov. ID upload. Image should be saved in S3 and the file URI saved in DB under the user’s ID folder.
+
+4. Start Work on Org Details Page Integration (Assigned to Abhinav + Dattu):
+* Capture org name, type, email, URL, street address, city, state, zip code, and country.
+*  Add backend support to persist the data in DB.
+*  Ensure validations and UI behavior are consistent with existing flows.
+
+5. Integrate Spring Boot Tracing Tools (Zipkin, Sleuth, Micrometer):
+Add these to pom.xml and begin learning tracing through YouTube (e.g., Java Techie). Rao mentioned this is important for observability in production.
+
+6. Improve Logging Consistency Across Classes:
+Ensure all services use a consistent logging interface (SLF4J or Java Util Logger). Avoid System.out.println() or Log4J.
+
+7. Prepare for Dynamic Debugging:
+Rao hinted future tasks will involve connecting your IDE to Kubernetes pods for live debugging. Begin research on how this works.
+
+8. Create GitHub Task for Org Page:
+Assist Abhinav by either assigning an existing issue or creating a new GitHub task in the volunteer repo.
+
+
+
+<details>
+<summary>April 9, 2025 @4pm PST</summary>
+
+### Time:  
 - 4 PM - 4:30 PM PST (30 minutes) 
 
 ### Meeting Lead:  
