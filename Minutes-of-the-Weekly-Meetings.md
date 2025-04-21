@@ -46,18 +46,18 @@ This page is designed to document weekly check-in updates where team members sha
 * Ramya demoed the Volunteer Wizard end-to-end.
 Steps include: Terms acceptance, government ID upload (saved in S3 and backend), skill selection, availability entry.
 
-**New Frontend-Backend Requirements for Volunteer Flow: **
+**New Frontend-Backend Requirements for Volunteer Flow:**
 * Rao requested enforcing mandatory validations on fields: Date of Birth, Gender, Street Address 1, State, and Zip code.
 * Preferences like secondary language, email, or phone will be moved to a new “Preferences” tab.
 
-*** Continuing Wizard from Saved State:**
+**Continuing Wizard from Saved State:**
 Amulya shared that backend already supports resuming from the step the user last left off (tracked via promotion_wizard_stage), but frontend integration is pending.
 
-*** New Task - Uploading Profile Picture :**
+**New Task - Uploading Profile Picture :**
 After the volunteer flow, the next task will be allowing users to upload their profile image.
 This is similar to the gov. ID file flow and can reuse the same S3 upload logic.
 
-*** New Task - Organization Details Page for Beneficiaries:**
+**New Task - Organization Details Page for Beneficiaries:**
 Rao assigned Dattatreya and Abhinav to work on capturing an organization's data from the logged-in user.
 Includes org name, type (non-profit/for-profit), email, URL, address with country.
 
