@@ -10,7 +10,7 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
-<summary>April 9, 2025 @4pm PST</summary>
+<summary>April 16, 2025 @4pm PST</summary>
 
 ### Time:  
 - 4 PM - 5:00 PM PST (1 Hour) 
