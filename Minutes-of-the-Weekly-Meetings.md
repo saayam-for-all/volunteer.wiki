@@ -18,7 +18,7 @@ This page is designed to document weekly check-in updates where team members sha
 **### Meeting Lead:  **
 - Dattatreya Badugu
 
-**Attendees: Rao K Bhethanabotla, Amulya Jampala, Ramya Udathaneni, Sheffali Rawat, Sreeja Tudhigeni, Pruthvi Raj, Dattatreya Badugu.**
+**Attendees: Rao K Bhethanabotla, Amulya Jampala, Ramya Udathaneni, Sheffali Rawat, Abhinav, Dattatreya Badugu.**
 
 **Topics Discussed:**
  
