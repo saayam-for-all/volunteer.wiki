@@ -47,36 +47,59 @@ This page is designed to document weekly check-in updates where team members sha
   *  Location
   *  Age
   *  Gender
+
   *NO fetching all data; use SQL "WHERE" clauses.
+
 • Status Updates from Team:
+
     *  Ramya and Amulya actively coordinating backend/frontend integrations.
+
     *  Pruthvi working on wizard step API exposure through API Gateway.
+
     *  Vashishth added to help with organization details and skillset backend updates.
+
 • Course Configuration Issue:
+
     * Pruthvi faced configuration issues due to differences in course configuration files across branches.
+
     * Suggested solution: use correct WebConfig from main working branch or temporarily bypass CORS locally.
+
 • Profile Skills Update Requirement:
+
     * Backend logic for updating Skills after becoming a volunteer needs to be created.
+
 • Volunteer Wizard Step Status API:
+
     * Pruthvi developing API to track user progress through volunteer onboarding steps.
+
     * Exposure through API Gateway still pending.
+
 • Testing & Review Plan:
+
     * All API endpoints to be tested locally and via API Gateway.
+
     * Code review pending for Pruthvi’s wizard status handler implementation.
+
 
 **2. Challenges Identified**
 
 • Database Credential Blockage:
+
        * EU database credentials are not yet working — Mohan Krishna is assisting.
+
 • Volunteer Matching Code Missing:
+
        * No existing code for volunteer-to-request matching.
+
        * New backend logic needs to be built from scratch.
-• Unlinked Old Pull Requests:
-       * Old PRs for database dynamic selection and GDPR compliance need re-verification with DevSecOps.
+
+ 
 • Testing Gap in Profile Skills and Organization Tabs:
+
        * Backend APIs for skills update and organization info missing/incomplete.
 
 3. Action Items
+
 • Dattatreya:
    * Continue Kanban board cleanup — Close outdated, irrelevant tasks.
    * Assign Vashishth to backend organization details task and skills update logic task.
