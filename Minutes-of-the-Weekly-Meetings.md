@@ -9,6 +9,94 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.   
 
 ---
+
+<details>
+<summary>April 23, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 5:00 PM PST (1 Hour) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees: Rao K Bhethanabotla, Amulya Jampala, Ramya Udathaneni, Pruthvi Raj , Vashishth Goswami, Dattatreya Badugu.**
+
+**Topics Discussed**
+• Backlog Cleanup:
+  * I(Dattu) raised concern about outdated tasks from August 2024 in Kanban board.
+  * Rao advised to close irrelevant items to reduce noise but keep any task that might be useful for future reference.
+• Backend API Assignments:
+  * New backend API for handling organization details form (name, address, zip code, country mandatory) created and assigned to Abhinav (lead: Dattu 
+    coordinating).
+  * Ramya and Amulya are assigned on profile section and volunteer onboarding flow improvements.
+• Volunteer Microservice Architecture Overview:
+     o	Rao shared the high-level architecture:
+          *  Frontend (React Web + React Native App) interacts with Volunteer Microservice.
+          *  Backend uses Java Spring Boot, deployed via AWS Lambda.
+          *  Database is Aurora PostgreSQL.
+          *  Cognito handles authentication.
+• Profile Management (Personal Info Update):
+   * Two updates needed when a user edits profile:
+       1. Update Cognito (Auth database)
+       2.Update Aurora Database
+   * Discussed new fields to collect: DOB, Gender, Language Preferences for future Volunteer Matching logic.
+•Volunteer Matching Algorithm Discussion:
+  * Request Microservice to make API call to Volunteer Microservice.
+  *  SQL query should filter efficiently based on:
+  *  Request Category
+  *  Location
+  *  Age
+  *  Gender
+  *NO fetching all data; use SQL "WHERE" clauses.
+• Status Updates from Team:
+    *  Ramya and Amulya actively coordinating backend/frontend integrations.
+    *  Pruthvi working on wizard step API exposure through API Gateway.
+    *  Vashishth added to help with organization details and skillset backend updates.
+• Course Configuration Issue:
+    * Pruthvi faced configuration issues due to differences in course configuration files across branches.
+    * Suggested solution: use correct WebConfig from main working branch or temporarily bypass CORS locally.
+• Profile Skills Update Requirement:
+    * Backend logic for updating Skills after becoming a volunteer needs to be created.
+• Volunteer Wizard Step Status API:
+    * Pruthvi developing API to track user progress through volunteer onboarding steps.
+    * Exposure through API Gateway still pending.
+• Testing & Review Plan:
+    * All API endpoints to be tested locally and via API Gateway.
+    * Code review pending for Pruthvi’s wizard status handler implementation.
+
+**2. Challenges Identified**
+
+• Database Credential Blockage:
+       * EU database credentials are not yet working — Mohan Krishna is assisting.
+• Volunteer Matching Code Missing:
+       * No existing code for volunteer-to-request matching.
+       * New backend logic needs to be built from scratch.
+• Unlinked Old Pull Requests:
+       * Old PRs for database dynamic selection and GDPR compliance need re-verification with DevSecOps.
+• Testing Gap in Profile Skills and Organization Tabs:
+       * Backend APIs for skills update and organization info missing/incomplete.
+
+3. Action Items
+• Dattatreya:
+   * Continue Kanban board cleanup — Close outdated, irrelevant tasks.
+   * Assign Vashishth to backend organization details task and skills update logic task.
+   * Coordinate with Mohan Krishna for EU database credential fix.
+Patch Vashishth and others with seniors for learning and task execution.
+• Ramya & Amulya:
+   * Complete backend/frontend integration for profile update and volunteer onboarding steps.
+   * Support Pruthvi on handler issues and CORS config correction.
+• Pruthvi:
+   * Finalize and push Wizard Step Status API.
+   * Share feature branch details in group for review and testing.
+   * Coordinate with Ramya and Amulya for handler corrections related to API Gateway exposure.
+• General Team:
+   *  Watch onboarding YouTube video prepared by volunteer Suguna (posted by Rao).
+   *  Frontend teams to implement profile picture upload integration with S3 storage.
+   *  Review and integrate skill update functionality.
+   *  Create new task for Request and Volunteer Matching API (if not yet created).
+
+
+
 <details>
 <summary>April 16, 2025 @4pm PST</summary>
 
