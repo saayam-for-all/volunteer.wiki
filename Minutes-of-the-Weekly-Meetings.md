@@ -82,13 +82,16 @@ This page is designed to document weekly check-in updates where team members sha
    * Assign Vashishth to backend organization details task and skills update logic task.
    * Coordinate with Mohan Krishna for EU database credential fix.
 Patch Vashishth and others with seniors for learning and task execution.
+
 • Ramya & Amulya:
    * Complete backend/frontend integration for profile update and volunteer onboarding steps.
    * Support Pruthvi on handler issues and CORS config correction.
+
 • Pruthvi:
    * Finalize and push Wizard Step Status API.
    * Share feature branch details in group for review and testing.
    * Coordinate with Ramya and Amulya for handler corrections related to API Gateway exposure.
+
 • General Team:
    *  Watch onboarding YouTube video prepared by volunteer Suguna (posted by Rao).
    *  Frontend teams to implement profile picture upload integration with S3 storage.
