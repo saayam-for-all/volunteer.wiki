@@ -11,6 +11,82 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 <details>
+<summary>April 30, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 4:30 PM PST (30 minutes) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees:  Amulya Jampala, Ramya Udathaneni, Pruthvi Raj , Vashishth Goswami, Abhinav, Sheffali Rawat , Dattatreya Badugu.**
+
+**Topics Discussed:**
+
+* AWS Integration Issues (S3 + Lambda): Persistent challenges were noted with integrating backend Lambda functions, especially around deployment and environment mismatch. Despite identical JAR files being shared between teammates, execution inconsistencies were reported—working on one system but failing on another. Rashmi and others from the front-end team were consulted but further troubleshooting is pending.
+
+* Profile Picture Upload Flow (Issue #76): Discussion confirmed that profile pictures are currently stored in local storage, causing loss when users switch browsers or clear cache. It was agreed that S3 storage integration and DB mapping is required, along with rendering logic that consistently retrieves the image from S3 upon login using the user ID.
+
+* Organization Details & Issue #74: Task is in progress with backend coding completed. Remaining work is centered around testing and ensuring accurate persistence in the database. Clarifications were shared on whether to model it as a separate entity or map it within the user schema.
+
+* Language Field Support (Issue #49): Backend validation of multilingual fields was tested and documented. The task scope involved confirming if data passed from the frontend is stored appropriately. This included checking DB persistence and microservice support for multiple language fields.
+
+* Frontend Modifications (Gov ID Upload): Progress was shared on addressing issues in the frontend flow of the government ID upload feature. This task is moving toward full end-to-end integration.
+
+* Pull Request and Gateway Exposure (Issues #69, #70, etc.): Discussions occurred around PR approval delays due to Uma's unavailability. There was confusion about merge permissions despite no base conflicts. A second API (address status check) was also created and now needs exposure via the API Gateway.
+
+**Challenges:**
+
+* Lambda Integration Errors: Ongoing issues with AWS Lambda deployment—jar files fail despite being identical, with class not found or DB URL exceptions showing up inconsistently across machines.
+
+* Missing Credentials for EU Database: API integration is being blocked by unresolved database credential issues for EU users. Attempts to verify or reset credentials have not yet been successful.
+
+* Frontend Rendering of Profile Pictures: Current setup does not persist profile images beyond browser sessions. Logic to fetch from S3 post-login is missing and needs to be implemented.
+
+* Documentation/Ownership Gaps: Some tasks were left without clear issue creation or reviewer assignments, especially around exposing new endpoints via API Gateway.
+
+**Action Items:**
+
+**Dattatreya:**
+* Follow up with Rao or Mohan to reset or re-share database credentials.
+* Update and manage all issues in the Kanban board and MOMs in the wiki.
+* Confirm merge permissions for Sheffali’s PR (#73) or coordinate with Rashmi or Uma
+* Create a new issue for API Gateway exposure as per Sheffali’s request and offer pairing support if needed.
+* Review Pruthvi’s task status on Issue #70 and confirm movement to testing. Coordinate new task assignments for Pruthvi based on availability.
+
+**Amulya:**
+* Finalize profile picture upload flow and discuss rendering logic to fetch images from S3 post-login.
+* Assist Sheffali with AWS and API Gateway setup as needed.
+* Review Issue #49 commits for language field support upon Abhinav’s request.
+* Coordinate with Ramya to jointly test AWS integration blockers and explore alternate credential setups.
+
+**Ramya:**
+* Continue working on frontend modifications for government ID flow.
+* Coordinate with Suchri (frontend dev) to complete integration tasks.
+* Collaborate with Amulya on reviewing Issue #49.
+* Stay engaged in helping unblock the AWS Lambda integration with Rashmi.
+
+**Sheffali:**
+* Await confirmation on PR #73 approval and proceed with API Gateway exposure once merged.
+* Share details with Dattu to create a new issue for the second API Gateway requirement.
+* Reach out to Amulya and Ramya for any S3/AWS-related implementation help if needed.
+
+**Abhinav:**
+* Complete testing and documentation for Issue #74 (Organization Details).
+* Share GitHub link and documentation for Issue #49 with Ramya and Amulya for review.
+
+**Vashishth:**
+* Coordinate with Abhinav on backend tasks related to organization profile update.
+* Provide feedback or enhancements before moving to testing.
+
+**Pruthvi:**
+* Confirm completion of Issue #70 and move to testing.
+* Share feature branch once pushed for review by the team.
+
+
+
+
+<details>
 <summary>April 23, 2025 @4pm PST</summary>
 
 ### Time:  
@@ -22,9 +98,7 @@ This page is designed to document weekly check-in updates where team members sha
 **Attendees: Rao K Bhethanabotla, Amulya Jampala, Ramya Udathaneni, Pruthvi Raj , Vashishth Goswami, Dattatreya Badugu.**
 
 **Topics Discussed**
-• Backlog Cleanup:
-  * I(Dattu) raised concern about outdated tasks from August 2024 in Kanban board.
-  * Rao advised to close irrelevant items to reduce noise but keep any task that might be useful for future reference.
+
 • Backend API Assignments:
   * New backend API for handling organization details form (name, address, zip code, country mandatory) created and assigned to Abhinav (lead: Dattu 
     coordinating).
@@ -104,7 +178,7 @@ This page is designed to document weekly check-in updates where team members sha
    * Continue Kanban board cleanup — Close outdated, irrelevant tasks.
    * Assign Vashishth to backend organization details task and skills update logic task.
    * Coordinate with Mohan Krishna for EU database credential fix.
-Patch Vashishth and others with seniors for learning and task execution.
+   * Patch Vashishth and others with seniors for learning and task execution.
 
 • Ramya & Amulya:
    * Complete backend/frontend integration for profile update and volunteer onboarding steps.
