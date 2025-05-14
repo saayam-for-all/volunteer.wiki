@@ -52,6 +52,7 @@ Rao explained how Cognito groups determine user dashboard views (beneficiary, st
 
 **Action Items:**
 🔹 Dattatreya: 
+
 •	Finalize the list of active vs inactive backend volunteers and coordinate with HR . 
 
 •	Arrange a 3-way sync with Abhinav and Vashishth to guide him through backend code logic.
@@ -59,6 +60,7 @@ Rao explained how Cognito groups determine user dashboard views (beneficiary, st
 •	Continue managing Issue #76 (Profile Picture Upload) and #78 (Lambda Deployment) progress, unblock as needed.
 
 🔹 Abhinav:
+
 •	Awaiting review for Issue #74. Needs to follow up with Ramya and Amulya. 
 
 •	Must implement backend validation (e.g., SQL injection checks) even if frontend validates. 
@@ -68,6 +70,7 @@ Rao explained how Cognito groups determine user dashboard views (beneficiary, st
 •	 Coordinate with Ramya and Amulya to have Issue #49 reviewed and closed out.
 
 🔹 Ramya:
+
 •	Coordinate with frontend developer to finalize validation for "Become a Volunteer" flow.
 
 •	Confirm database schema and sequence generation for EU user IDs. 
@@ -78,6 +81,7 @@ Rao explained how Cognito groups determine user dashboard views (beneficiary, st
 •	Add unit tests to backend logic and look into Mockito  
 
 🔹 Vashishth:
+
 •	Continue learning Java and backend flow. Needs 1:1 sync with Abhinav or you for guidance. 
 
 •	Paired on Issue #74 but yet to contribute code. Needs deeper technical understanding.
