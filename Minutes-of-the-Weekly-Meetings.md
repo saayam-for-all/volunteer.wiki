@@ -23,41 +23,63 @@ This page is designed to document weekly check-in updates where team members sha
 **Topics Discussed:**
 •	 Ongoing Issues – Microservice Tasks :
 You initiated a status check on ongoing tasks like Issue #74 (Organization Details) and testing language support. Abhinav confirmed that Issue #49 (Language Support Testing) is closed and Issue #74 has an active merge request pending review.
+
 •	Architecture Review & API Flow : Rao emphasized the importance of implementing clean GET and POST APIs to render full personal information pages in one call (e.g., name, gender, DOB, language preferences). He explained that organization details and user profiles should load in one JSON call and backend should persist edited data with validations.
+
 •	SQL Injection & Backend Validation : Rao introduced the concept of SQL injection and stressed the importance of validating all backend inputs even if the frontend performs checks. The backend must not "trust" incoming requests.
+
 •	Profile Picture Upload Logic: Ramya explained the backend integration with AWS S3 is working and the image URL is retrieved successfully, but rendering the image on the frontend requires pre-signed URLs due to bucket privacy.
+
 •	Frontend UX Feedback : Rao pointed out poor alignment, excess white space, and inactive dropdowns like Google Drive and Dropbox in the “Upload Government ID” step. Recommendations were made to improve UX and remove/disable non-functional options.
+
 •	Volunteer Matching API Planning: Rao outlined how Request Microservice should call Volunteer Microservice to fetch volunteers with matching skills. This will require paginated, filterable APIs based on skill sets like “gardening,” limiting data to top N results, and potentially using AWS EventBridge for response timeouts.
+
 •	User Group and Cognito Integration 
 Rao explained how Cognito groups determine user dashboard views (beneficiary, steward, super admin). The system should fetch the user’s group and preferences using email → userID → full data model.
 
 
 **Challenges Identified:**
 •	Issue #74 Pending Review: Abhinav submitted a merge request but is waiting on Ramya and Amulya to review.
+
 •	 Database URL/Permission Problem: Ramya confirmed that while S3 URL is retrieved, rendering profile pictures in the frontend fails due to restricted bucket access.
+
 •	No Validation in Frontend: Rao noticed mandatory fields like organization name or email don’t show required indicators or validation errors. This leads to poor user experience and risks.
+
 •	Lack of Unit Testing: No one in the volunteer microservice team has implemented unit tests yet. Rao mentioned using JUnit and Mockito as critical steps.
+
 •	Volunteer Matching Logic Not Yet Assigned: No owner currently working on volunteer-request skill matching API. Needs a senior developer and design direction.
 
 
 **Action Items:**
 🔹 Dattatreya: 
 •	Finalize the list of active vs inactive backend volunteers and coordinate with HR . 
+
 •	Arrange a 3-way sync with Abhinav and Vashishth to guide him through backend code logic.
+
 •	Continue managing Issue #76 (Profile Picture Upload) and #78 (Lambda Deployment) progress, unblock as needed.
+
 🔹 Abhinav:
 •	Awaiting review for Issue #74. Needs to follow up with Ramya and Amulya. 
+
 •	Must implement backend validation (e.g., SQL injection checks) even if frontend validates. 
+
 •	Add unit tests to improve code coverage for Organization Details module. 
+
 •	 Coordinate with Ramya and Amulya to have Issue #49 reviewed and closed out.
+
 🔹 Ramya:
 •	Coordinate with frontend developer to finalize validation for "Become a Volunteer" flow.
+
 •	Confirm database schema and sequence generation for EU user IDs. 
+
 •	 Review Abhinav’s Issue #74 merge request.
+
+
 •	Add unit tests to backend logic and look into Mockito  
 
 🔹 Vashishth:
 •	Continue learning Java and backend flow. Needs 1:1 sync with Abhinav or you for guidance. 
+
 •	Paired on Issue #74 but yet to contribute code. Needs deeper technical understanding.
 
 
