@@ -10,6 +10,64 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+<summary>May 14, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 4:30 PM PST (30 minutes) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees:  Ramya Udathaneni, Pruthvi Raj , Vashishth Goswami, Abhinav,  Dattatreya Badugu, Veenita Joshi, Raj .**
+
+**Topics Discussed:**
+Team Introductions & Roles: Each team member introduced themselves to new TPM Veenita Joshi. Veenita confirmed she would support backend coordination. 
+
+**Task Updates:**
+
+Issue #76 (Profile Picture Upload): Ramya confirmed most backend integration is complete. Final tweaks are pending; ETA shared as two days.
+
+Issue #74 (Organization Details Section): Abhinav confirmed development and testing are complete. Awaiting PR review and merge.
+
+Dual DB Storage Logic: Ramya explained challenges around EU vs. non-EU user file storage. Requires backend DB table changes and further discussion with DB team.
+
+Testing Process: Raj asked about CI/CD automation. Dattu clarified testing is currently manual, conducted by dev leads/testers.
+
+Backlog Ownership: Dattu shared concern over long-pending issues (e.g., from Aug 2024). He’s actively trying to reassign or close these.
+
+
+**Challenges:**
+ 
+Dual DB Table Setup: Ramya needs support from DB team to implement EU/non-EU logic for S3 uploads.
+
+Old Backlog Issues: Many long-standing tickets exist with unclear ownership or contributors who have left.
+
+**Action Items:**
+ 
+Dattu:
+
+Approve and merge Abhinav’s PR for Issue #74
+
+Continue working to clear long-pending issues from Kanban
+
+Assign tasks to Vashishth once Rao confirms next backlog items
+
+
+Ramya:
+
+Finalize Profile Pic Upload integration (#76) within 2 days
+
+Coordinate with DB team for EU/non-EU file storage logic
+
+
+Abhinav
+
+Monitor PR feedback on Org Details issue (#74)
+
+Update docs/comments if further clarification is requested. 
+
+---
+<details>
 <summary>May 7, 2025 @4pm PST</summary>
 
 ### Time:  
