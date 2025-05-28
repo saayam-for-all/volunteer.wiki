@@ -10,15 +10,15 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
-<summary>May 14, 2025 @4pm PST</summary>
+<summary>May 21, 2025 @4pm PST</summary>
 
 ### Time:  
-- 4 PM - 4:30 PM PST (30 minutes) 
+- 4 PM - 5:00 PM PST (1 hour) 
 
 **### Meeting Lead:  **
 - Dattatreya Badugu
 
-**Attendees:  Ramya Udathaneni, Pruthvi Raj , Vashishth Goswami, Abhinav,  Dattatreya Badugu, Veenita Joshi, Raj .**
+**Attendees:   Rao K Bhethanabotla , Vashishth Goswami, Abhinav,  Dattatreya Badugu, Veenita Joshi.**
 
 Topics Discussed
 1.	User Onboarding Flow – Address Check Enforcement
@@ -47,31 +47,48 @@ o	Include unit testing tasks too for each feature.
 
 🚧 Challenges Identified
 •	Address Check Logic not yet integrated — Rashmi reported frontend is blocked waiting for backend API.
+
 •	Volunteer Matching not linked — Matching logic isn’t yet connected between Request and Volunteer microservices.
+
 •	Task gaps in GitHub Kanban — Rao noted we’re missing proper task tracking for multiple MVP components.
+
 •	Code review & test coverage still informal — Not all PRs include required unit tests or 90% coverage validation.
 
+
 ✅Action Items (By Name)
+
 Datta:
+
 •	Create/confirm GitHub issues for:
+
 o	Profile Address Check API
+
 o	Volunteer Promotion Logic 
+
 o	Matching API Endpoint (called by Request MS → Volunteer MS)
+
 •	Review and update Volunteer Kanban board for 1.0 MVP tasks
+
 Veenita:
 •	Act as bridge between Request MS and Volunteer MS
+
 •	Join sync with Rubal and Sankirt to resolve disconnect in API planning
+
 •	Validate REST API structure in Spring Boot 3 & JDK 17+
+
 •	Align test coverage enforcement with DevSecOps
+
 Abhinav:
 •	Submitted Automation Details section for PR #79
+
 •	Will finalize after Ramya/Amulya review coding standards
+
 •	Testing already done in Postman + DB screenshots uploaded
+
 Vashishth:
 •	Reported no active task; awaiting assignment
+
 •	Will be picked up after Kanban is updated
-
-
 
 
 
