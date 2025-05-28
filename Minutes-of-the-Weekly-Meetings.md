@@ -20,6 +20,72 @@ This page is designed to document weekly check-in updates where team members sha
 
 **Attendees:  Ramya Udathaneni, Pruthvi Raj , Vashishth Goswami, Abhinav,  Dattatreya Badugu, Veenita Joshi, Raj .**
 
+Topics Discussed
+1.	User Onboarding Flow – Address Check Enforcement
+o	All new users must complete their profile, especially the address information, before using any core functionality like "Create Help Request" or "Become a Volunteer."
+o	The Frontend should call a backend API to check if address info is present.
+	If not, the user will be redirected to the Personal Information page.
+	This should include a friendly greeting message and a graceful fallback, ensuring users don't hit a hard error.
+2.	Volunteer Promotion Wizard – 1.0 MVP Must-Have
+o	The wizard must be fully implemented. It handles volunteer onboarding, skill selection, profile building, etc.
+o	CRUD operations (Create, Read, Update, Delete) related to volunteers are managed by the Volunteer Microservice.
+o	Once a user completes the wizard, promotion logic (how we add them to the volunteer pool) must be finalized.
+3.	Volunteer Matching Logic – Inter-Microservice Communication
+o	When a Help Request is created (from the Request microservice), it must call the Volunteer microservice to return a list of matched volunteers.
+o	Rao emphasized this is a key 1.0 MVP feature and communication between services must work smoothly.
+o	The matching algorithm written by Vaishnavi needs to be:
+	Located
+	Validated
+	Integrated into the main/test/dev branches.
+4.	Cost-Saving Architecture & Lambda Usage
+o	Rao explained the cost-saving strategy using AWS Lambda instead of hosting containers long-term.
+5.	Kanban Cleanup and Task Visibility
+o	Rao asked to review all 1.0 MVP work and create missing GitHub tasks.
+o	Organize tasks into Backlog → To-Do → In Progress → Blocked → Done.
+o	Include unit testing tasks too for each feature.
+
+
+🚧 Challenges Identified
+•	Address Check Logic not yet integrated — Rashmi reported frontend is blocked waiting for backend API.
+•	Volunteer Matching not linked — Matching logic isn’t yet connected between Request and Volunteer microservices.
+•	Task gaps in GitHub Kanban — Rao noted we’re missing proper task tracking for multiple MVP components.
+•	Code review & test coverage still informal — Not all PRs include required unit tests or 90% coverage validation.
+
+✅Action Items (By Name)
+Datta:
+•	Create/confirm GitHub issues for:
+o	Profile Address Check API
+o	Volunteer Promotion Logic 
+o	Matching API Endpoint (called by Request MS → Volunteer MS)
+•	Review and update Volunteer Kanban board for 1.0 MVP tasks
+Veenita:
+•	Act as bridge between Request MS and Volunteer MS
+•	Join sync with Rubal and Sankirt to resolve disconnect in API planning
+•	Validate REST API structure in Spring Boot 3 & JDK 17+
+•	Align test coverage enforcement with DevSecOps
+Abhinav:
+•	Submitted Automation Details section for PR #79
+•	Will finalize after Ramya/Amulya review coding standards
+•	Testing already done in Postman + DB screenshots uploaded
+Vashishth:
+•	Reported no active task; awaiting assignment
+•	Will be picked up after Kanban is updated
+
+
+
+
+
+<details>
+<summary>May 14, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 4:30 PM PST (30 minutes) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees:  Ramya Udathaneni, Pruthvi Raj , Vashishth Goswami, Abhinav,  Dattatreya Badugu, Veenita Joshi, Raj .**
+
 **Topics Discussed:**
 Team Introductions & Roles: Each team member introduced themselves to new TPM Veenita Joshi. Veenita confirmed she would support backend coordination. 
 
