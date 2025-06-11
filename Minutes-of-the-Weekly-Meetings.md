@@ -10,6 +10,80 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+<summary>June 4, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 5:00 PM PST (1 hour) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees:   Rao K Bhethanabotla , Abhinav,  Dattatreya Badugu, Ramya Udathaneni, Yogesh, DhanaShree.**
+
+Topics Discussed
+
+1. Volunteer Matching Workflow:
+
+Rao explained how the Request Microservice fetches volunteers by checking skill and location. If the request is in-person, it uses the Spatial Microservice to find volunteers nearby based on the beneficiary’s address (similar to Uber’s logic). If no perfect matches are found, it falls back on fuzzy logic using clustering algorithms to fetch 90-95% matching volunteers.
+
+2. Profile Picture Security via Spring Boot:
+
+Rao reiterated that S3 image fetches (like profile pics) must go through the backend (Volunteer Microservice), not accessed directly from frontend. This prevents exposure of AWS credentials. He confirmed the flow: backend fetches the image from S3 and sends it to frontend as a byte stream. This applies to all uploads (like Government ID as well).
+
+3. Dynamic Configuration & Application Properties:
+
+Rao emphasized that application.properties should never be committed to GitHub. Each dev should keep a local version and in production, configurations should be fetched dynamically from AWS AppConfig and secrets stored in AWS KMS (Key Management Service). This avoids downtime and supports 6-9s uptime.
+
+4. DevOps Best Practices:
+
+The call concluded with Rao advocating for "dynamic, zero-downtime systems" that reload config values live without redeploying containers or Lambda functions. He stressed the importance of high availability and becoming industry-ready with such practices.
+
+
+Challenges
+
+CORS Error During S3 Image Fetch:
+
+The React frontend was getting CORS issues while accessing profile pics using pre-signed URLs. Rao clarified that the right way is to fetch the image through the backend, not expose S3 links directly.
+
+Volunteer Matching Logic Needs Validation:
+
+The matching logic written by Vaishnavi must be located, reviewed, and integrated into the Volunteer Microservice. It’s not yet confirmed which branch it’s in.
+
+New Developers Lacking Local Setup:
+
+Yogesh faced issues due to missing or outdated application.properties in his setup. Rao suggested borrowing this from experienced devs and maintaining it locally - not pushing it to GitHub.
+
+Action Items: 
+
+Datta:
+
+Finalize readiness of the Profile Picture Upload flow (#76) and Organization Details task (#74). Confirm both are moved to testing.
+
+
+Amulya Jampala:
+
+Share working application.properties file with Yogesh and new devs for local setup.
+
+Continue backend integration work for S3 image fetch flow using byte stream (not pre-signed URLs).
+
+Yogesh Goel:
+
+Configure local Spring Boot app using shared application.properties file from Amulya.
+
+Vaishnavi (pending):
+
+Her existing matching logic needs to be tracked and merged into active branches after validation. (Responsibility not reassigned yet.)
+
+All Devs:
+
+Avoid direct S3 access from frontend; enforce backend-only data access model.
+
+Follow AppConfig + KMS strategy for secrets/configs in future deployments.
+
+
+
+
+<details>
 <summary>May 21, 2025 @4pm PST</summary>
 
 ### Time:  
