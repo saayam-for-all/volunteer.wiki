@@ -10,6 +10,47 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+<summary>June 19, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 4:15 PM PST (15 mins) 
+
+**### Meeting Lead:  **
+- Uma Rani Molleti
+
+**Attendees:   Abhinav, Yogesh, Shreenidhi Acharya, Pruthvi Raj, Uma Rani Molleti.**
+
+Topics Discussed
+
+1. Communication between request and volunteer microservice:
+
+ POC needs to be done to confirm which approach will be taken for communication between request microservice and volunteer microservice.
+
+2. SNS notification:
+
+To find out how the SNS notification will be done.
+
+
+Action Items: 
+
+Shreenidhi Acharya:
+Shreenidhi faced issues due to missing or outdated application.properties in her setup. Share application properties to her by team members
+
+Uma Rani Molleti:
+1.Share working application.properties file with Shreenidhi 
+2.Add a new feature POC for communication between microservices
+
+Yogesh Goel:
+Getting error in swagger .So , he will take the task to fix the bug.
+
+Abhinav:
+Has completed the task #74 https://github.com/saayam-for-all/volunteer/issues/74
+
+Pruthvi Raj:
+Has completed the task https://github.com/saayam-for-all/volunteer/issues/70
+Will work with amulya on common handler
+
+<details>
 <summary>June 4, 2025 @4pm PST</summary>
 
 ### Time:  
