@@ -10,6 +10,112 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+<summary>June 25, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 4:30 PM PST (30mins) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees: Harshith,  Pruthvi Raj, Uma Rani Molleti, Dattatreya Badugu, Abhinav , Keerthi Reddy Bojja , Veenita Tikle Joshi ,Shreenidhi Acharya ,Yogesh Goel**
+
+**Topics Discussed:**
+
+* Discussed Issue #81: API communication between Request and Volunteer services (REST template vs gRPC).
+
+* Issue #82: Swagger documentation is currently broken; bug investigation ongoing.
+
+* New enhancement: Implement Notification API via Volunteer Microservice instead of Request Microservice to display notification count on the frontend.
+
+* Notification task was added to backlog, needing a count of unread notifications stored in Request DB but served via Volunteer service.
+
+* Profile section updates discussed: Personal details page refinement
+
+* Address handling already covered by a separate API, duplication avoided
+
+* Prithvi completed volunteer visit API and took ownership of address update API.
+
+* Organization details API tested successfully via Postman but showing CORS errors in frontend (assigned for resolution).
+
+* Many volunteers completed onboarding and are ready for new tasks.
+
+* DevOps and Backlog Clarifications
+
+* AWS KMS integration (Issue #42) is in progress.
+
+* Document Signing and DevOps-related backlog items kept on hold as per Rao’s instruction.
+
+* Rashmi is verifying the connectivity and CORS errors for deployed APIs.
+
+**🔴 Challenges Identified**
+* Swagger UI Bug: The Swagger interface stopped showing APIs; needs root cause analysis.
+
+* Notification Service Ownership: Confusion between whether Volunteer or Request service should handle notification count logic. Rao confirmed it must go through Volunteer service.
+
+* CORS Errors: APIs tested successfully on Postman but failing on frontend due to CORS misconfiguration on AWS Gateway.
+
+* Volunteer Assignment Delays: Multiple volunteers completed onboarding but lacked immediate task assignments due to pending integration confirmations.
+
+* AWS Integration Clarity: Partial updates exist but not fully aligned across teams.
+
+**✅ Action Items by Name**
+Datta
+
+* Continue managing backend team coordination and assigning new volunteers to tasks.
+
+* Share tracking sheet and confirm with Rashmi which APIs are not functioning on frontend.
+
+* Move completed tasks like Org Details API to testing status in tracker.
+
+* Coordinate with Himanshu as co-project manager.
+
+* Confirm with Rao regarding DevOps backlog and hold requests.
+
+* Remove inactive volunteers from weekend deployment task list.
+
+Yogesh
+
+* Investigate and resolve Swagger documentation bug (Issue #82).
+
+Harshit Balanani
+
+* Assigned to Issue #81 — REST template vs gRPC communication POC for Volunteer ↔️ Request services.
+
+Uma
+
+* Help new volunteers (e.g., Harshit) resolve setup issues (e.g., Maven/JDK dependencies).
+
+* Support testing and maintain updated tracking of API testing status.
+
+Prithvi
+
+* Completed volunteer visit API and address update API.
+
+* Continue working on profile section tasks as needed.
+
+Sreenidi
+
+* Completed onboarding (Issue #64) and seeking next tasks.
+
+* Assigned notification task; Datta to provide backend DB details.
+
+
+Rashmi
+
+* Working on frontend testing. Verifying which APIs are causing CORS errors.
+
+
+
+
+
+
+
+
+
+
+
+<details>
 <summary>June 19, 2025 @4pm PST</summary>
 
 ### Time:  
