@@ -10,6 +10,114 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+<summary>July 30, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 5:20 PM PST (1 hour 20 mins) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees: Dattatreya Badugu, Abhinav, Rao Bhethanabotla, Deepika Tendulkar, Harshit Bhavnani, Keerthi Reddy Bojja, Manikanta, Pallavi Chitrada, Poorna Pegada, Pranavi Addagatla, Pruthvi Raj Annam, Rachana Patil, Ramya Sahithya Magani, Satish Kumar Elangoven, Yogesh Goel
+
+Topics Discussed:
+
+**Debugging Volunteer User Table Insertion Issue:**
+Rao and Abhinav investigated a blocker related to inserting records into the volunteer user table. The issue was likely due to either a misconfigured schema, missing data validation, or improper logging/debugging strategies.
+
+**Schema Usage & Best Practices:**
+Rao emphasized that only one schema should be used across the application (e.g., virginia_dev_siam_rdbms) to prevent query conflicts. Multiple schemas are now deprecated in the dev environment.
+
+**Lambda Function Naming & Organization:**
+Rao pointed out the disorganized structure in the AWS S3 bucket and Lambda function naming. He insisted on restructuring them to mirror API Gateway hierarchy for better maintainability and clarity.
+
+**Logging & Debugging Standards:**
+Rao strongly recommended using structured logging (with levels like INFO, DEBUG) and suggested not to use of Log4j. Instead, Java's Logger utility should be integrated with clear log messages for debugging. Poor logging practices are making root cause identification difficult.
+
+**Post-trigger Lambda & Cognito Integration:**
+Volunteers must trace how the post-confirmation trigger from Cognito is invoking the relevant Lambda functions for onboarding volunteers. Abhinav was asked to validate the flow and log behavior during this invocation.
+
+**Code Hygiene & Documentation:**
+
+All service classes should have Javadoc-style comments.
+
+Methods should use parameter validation (@Valid, null checks).
+
+Repository operations like save() should be logged.
+
+Adopt standard naming for methods and files.
+
+Use structured folders inside S3 like: /code/dev/volunteer/v001/....
+
+Profile Tab & MVP Completion:
+Rao stressed the need to build GET and PUT API support for each tab in the profile page. This includes:
+
+Personal Info , Skills , Availability , Password , Location , Languages. 
+
+**Sign-out Flow Enhancement:**
+Rao suggested implementing a sign-out feedback mechanism where users exiting the system are shown a message and optionally asked to share feedback. UX team (Magna) will design the screen, but backend should prepare the data capture support.
+
+**Challenges Identified**
+
+Inconsistent schema references across services leading to volunteer onboarding issues.
+
+Lambda functions are poorly named and stored in unstructured S3 paths.
+
+Lack of standard loggers and proper debug outputs - causing extended debugging cycles.
+
+Absence of API endpoint documentation, naming consistency, or post-trigger tracing.
+
+
+Action Items (By Name) :
+
+Datta:
+
+ Create and assign GitHub issues for each GET/PUT API tab support under the Profile page.
+
+ Create a new issue for Sign-Out feature and coordinate with Magna for UI design.
+
+ Maintain consistency in AWS S3 code bucket structure - propose cleanup plan.
+
+ Follow up with Yoga to define standard API naming conventions across Lambda functions.
+
+
+Abhinav:
+
+Resolve volunteer onboarding issue by:
+
+Verifying schema references in DB and Lambda
+
+Adding Java logger statements (INFO/DEBUG)
+
+Tracing POST confirmation trigger path from Cognito
+
+Implementing proper parameter validation (@Valid)
+
+Follow the Request microservice structure to refactor handler/service classes.
+
+Clean up unnecessary old Lambda functions and test updated flows in CloudWatch.
+
+Pallavi:
+
+ Continue collaborating with Abhinav to debug DB schema and confirm correct usage.
+ Assist with user table insert issue and check Hibernate-generated queries.
+
+
+All Developers:
+
+ Adopt Java logging standards (LoggerFactory, info/debug levels).
+
+ Add meaningful method-level comments and Javadoc annotations.
+
+ Validate all inputs before database operations.
+
+ Follow Fang’s Request Microservice design pattern for controller/service segregation.
+
+ Prepare GET and PUT API implementations for respective assigned tabs.
+
+
+
+<details>
 <summary>June 25, 2025 @4pm PST</summary>
 
 ### Time:  
