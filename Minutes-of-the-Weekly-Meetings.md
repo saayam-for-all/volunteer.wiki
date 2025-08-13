@@ -10,6 +10,130 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+<summary>August 8 , 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 4:30 PM PST ( 30 mins) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees: Dattatreya Badugu, Aniket, Deepika Tendulkar, Jainish Shah, Keerthi Reddy, Koushik Varma Mudunuri, Manikanta, Poojan Akhani, Rachana Patil, Ramya Magani, Sanjana Vegesna, Shreenidhi Acharya (She/her), Suraj Reddy Alluri, Vashishth, Yashasvi Musku. 
+
+**1. Topics Discussed: **
+
+Backend Database Access & Setup Issues:
+
+Manikanta reported persistent database access issues and lack of data in local environments.
+
+He mentioned request microservice setup is also incomplete.
+
+Communication with Mohan Krishna for database resolution is recommended, though time zone differences with India-based volunteers are a blocker.
+
+Volunteer Availability Tab (Issue #88): 
+
+Manikanta completed coding two endpoints for GET and PUT availability using the service layer.
+
+No hardcoding was done; integration is API-based and ready for testing.
+
+Coordination with Amulya for testing and closure was discussed.
+
+Onboarding New Volunteers
+
+Datta asked new volunteers if they had access to application.properties, GitHub, and set up dev environments.
+
+Volunteers who completed the beginner task were encouraged to assign themselves to Issue #90 (VCN Deployment).
+
+GitHub access limits (only 10 self-assigns) and workaround via manual assignment were explained.
+
+Pending Task Assignments
+
+Six volunteers (Ramya, Srinidhi, Keerthi, Rachana, Kaushik, Vashishth) requested new tasks after completing the beginner one.
+
+Datta offered two tasks and suggested coordination with senior devs like Abhinav and Ramya.
+
+Sign-Out Feature Development (Issue #92): 
+
+Vashishth, Rachana, and Keerthi were informed about the implementation of Sign-Out functionality discussed in the previous call.
+
+Datta reminded them to refer to the GitHub issue for implementation details and coordinate with seniors for support.
+
+Change Password Feature (Issue #87)
+
+
+
+General Setup Support: 
+
+Jainish Shah requested help setting up the dev environment and facing property file issues.
+
+Datta agreed to share the correct properties file and emphasized getting proper GitHub/Project access from HR for project visibility.
+
+
+2. Challenges Identified
+
+Database Access and Data Availability: Local setup issues due to missing data.
+Difficulty coordinating with Mohan Krishna due to time zones.
+
+Volunteer Assignment Management: Too many new volunteers joining, making it hard to track who has completed the beginner task and what to assign next.
+GitHub’s 10-person assignment limit created access issues.
+
+Infrastructure Access: Several volunteers lacked AWS or GitHub access, preventing them from progressing with setup or tasks.
+
+Pending Testing on Issue #88: Availability tab coding is done but not yet reviewed or tested.
+
+
+3. Action Items – by Name:
+
+Datta:
+
+Share updated application.properties file with Jainish and others.
+
+Assign two pending tasks to new volunteers (Ramya, Srinidhi, Rachana, Kaushik, Vashishth, Keerthi).
+
+Coordinate with Amulya to move Availability Tab (#88) to testing.
+
+Close Issue #87 after confirmation from Sanjana.
+
+Ensure GitHub access limits are handled by manually reassigning beginner issues (#90).
+
+Manikanta: 
+
+Follow up with Mohan Krishna on database issues and schedule a call if needed.
+
+Coordinate with Amulya to finalize testing of Availability Tab APIs.
+
+Confirm final state of Issue #88 and ensure merge into test branch.
+
+Sanjana & Deepika: 
+
+Confirm with Datta that Issue #87 is closed.
+
+Wait for assignment of new tasks by next day.
+
+Vashishth, Rachana, Keerthi: 
+
+Review Sign-Out Feature Issue #92 and begin work on implementation.
+
+Coordinate with Abhinav or Ramya for architecture understanding and task support.
+
+Ramya, Srinidhi, Kaushik, Rachana, Vashishth: 
+
+Assigned beginner/next tasks (possibly Issue #90 or similar).
+
+Join Scrum calls or ping senior devs for guidance on assigned work.
+
+Jainish Shah: 
+
+Get correct application.properties file from Datta.
+
+Contact HR for GitHub and project access.
+
+Begin beginner task setup after environment is fixed.
+
+
+
+
+<details>
 <summary>July 30, 2025 @4pm PST</summary>
 
 ### Time:  
