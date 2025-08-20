@@ -10,7 +10,122 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
-<summary>August 8 , 2025 @4pm PST</summary>
+<summary>August 13, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 5:00 PM PST ( 1 hour) 
+
+**### Meeting Lead:  **
+- Dattatreya Badugu
+
+**Attendees: Dattatreya Badugu, Aniket, Deepika Tendulkar, Jainish Shah, Keerthi Reddy, Koushik Varma Mudunuri, Manikanta, Poojan Akhani, Rachana Patil, Ramya Magani, Sanjana Vegesna, Shreenidhi Acharya (She/her), Suraj Reddy Alluri, Vashishth, Yashasvi Musku. 
+
+📝 Meeting Summary – Backend Volunteer Team (August 8)
+
+ Topic: Backend Architecture Deep Dive, DB Schema Alignment, and Volunteer Skill Matching
+
+**🔷 Topics Discussed**
+
+Database Design Concepts:
+
+Rao explained RDBMS vs NoSQL vs NewSQL, and emphasized the relevance of relational DBs (like Postgres) for our project.
+
+Introduced terms like DDL (Data Definition Language) and DML (Data Manipulation Language) for interview prep.
+
+Described schema design and table constraints (primary keys, varchar lengths, etc.) using examples from Pallavi’s current DB schema work.
+
+Sparse Table Issues:
+
+Rao highlighted that many current tables are sparsely populated, wasting storage (and thus AWS cost).
+
+Example: columns like description are allocated space but often remain empty.
+
+**Volunteer Matching Logic:**
+
+Rao demonstrated how category ID mapping between volunteer skills and request categories should be stored.
+
+Suggested creating a new mapping table (e.g., user_skills_map) to link volunteer user_id and category_id efficiently.
+
+**Matching API Flow & Pagination:**
+
+Emphasized that Volunteer Microservice should not return bulk data.
+
+We must use pagination and scrollable result sets using LIMIT + cursor-based retrieval to avoid memory crashes.
+
+Pagination should be parameterized (e.g., 5, 10, 20 rows) based on frontend settings.
+
+**JPA vs JDBC Use:**
+
+Rao clarified when to use JPA (default) vs direct SQL/JDBC (for advanced queries).
+
+If JPA fails to support pagination or joins, switch to raw SQL using JDBC.
+
+**Request Notification Lifecycle:**
+
+Explained how Request Microservice fetches matching volunteers → sends notifications → waits for 24 hours using AWS EventBridge.
+
+The first responder becomes the Lead Volunteer, and others are dropped from the queue.
+
+Immediate Issues to Be Created & Tracked:
+
+Rao asked Datta to create GitHub issues for:
+
+Sparse Table Refactoring
+
+Volunteer-Skill Mapping Table Creation
+
+Scrollable Result Set Implementation
+
+Matching API Pagination Logic
+
+**🚧 Challenges Identified**
+
+Wrong DB Field Lengths: Field size mismatches (e.g., varchar(50) receiving 100 chars) cause insertion failures.
+
+Volunteer Skills stored incorrectly: Skills are currently inside the user table instead of being normalized to a mapping table.
+
+Pagination missing in matching API: Risk of memory overflow and system crash.
+
+Beginner onboarding gaps: Volunteers like Yashasvi and Susmitha reported missing Git access and setup issues.
+
+**✅ Action Items**
+🧑‍💻 Datta
+
+ Create 4 GitHub Issues  :
+
+Issue: Volunteer Skill Mapping Table
+
+Type: Feature
+
+Details: Design a new table user_skill_map with user_id and category_id using foreign keys.
+
+Issue: Sparse Table Cleanup
+
+Type: Refactor
+
+Details: Review DB schemas with Pallavi to identify and optimize sparse columns.
+
+Issue: Implement Pagination in Matching API
+
+Type: Feature
+
+Details: Add limit/offset and page size handling to the GET API endpoint returning matching volunteers.
+
+Issue: Scrollable Result Set Handling
+
+Type: Feature
+
+Details: Ensure the backend uses scrollable cursor-based retrieval for result sets > 20 rows.
+
+ Connect with Pallavi for finalizing user_skill_map schema and implementation approach.
+
+
+
+
+
+
+<details>
+<summary>August 6, 2025 @4pm PST</summary>
 
 ### Time:  
 - 4 PM - 4:30 PM PST ( 30 mins) 
