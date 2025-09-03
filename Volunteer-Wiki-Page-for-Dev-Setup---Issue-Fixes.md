@@ -7,3 +7,11 @@ Purpose:
 - All the roadblocks and issues that arise during set-up must be updated here. 
 
 
+---
+
+## Table of Contents  
+-  Common setup issues and resolutions.  
+
+---
+<details>
+<summary>1</summary>
