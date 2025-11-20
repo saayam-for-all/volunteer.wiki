@@ -9,6 +9,41 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.   
 
 ---
+
+<details>
+<summary>November 19, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 5:00 PM PST ( 1 hour) 
+
+**### Meeting Lead:  **
+- Pallavi Khabale
+
+**Attendees: Rao Bhethanabotla, Pallavi Khabale, Abhinav, Keerthi Reddy, Mona Udasi, Nishchith Rao, Priyanka M, Ramya Magani, Sameer Yadav, Shreenidhi Acharya, Srinidhi Ganta, Suraj Reddy Alluri
+
+📝 Meeting Summary – Backend Volunteer Team (November 8)
+
+ Topic: 
+
+**🔷 Topics Discussed**
+
+
+
+**Logic:**
+
+Rao demonstrated 
+
+
+
+**🚧 Challenges Identified**
+
+
+
+**✅ Action Items**
+🧑‍💻 Datta
+
+
+
 <details>
 <summary>August 13, 2025 @4pm PST</summary>
 
