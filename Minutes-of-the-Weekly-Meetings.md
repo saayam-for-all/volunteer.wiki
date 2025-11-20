@@ -16,12 +16,12 @@ This page is designed to document weekly check-in updates where team members sha
 ### Time:  
 - 4 PM - 5:00 PM PST ( 1 hour) 
 
-**### Meeting Lead:  **
+**Meeting Lead**
 - Pallavi Khabale
 
-**Attendees: Rao Bhethanabotla, Pallavi Khabale, Abhinav, Keerthi Reddy, Mona Udasi, Nishchith Rao, Priyanka M, Ramya Magani, Sameer Yadav, Shreenidhi Acharya, Srinidhi Ganta, Suraj Reddy Alluri
+**Attendees:** Rao Bhethanabotla, Pallavi Khabale, Abhinav, Keerthi Reddy, Mona Udasi, Nishchith Rao, Priyanka M, Ramya Magani, Sameer Yadav, Shreenidhi Acharya, Srinidhi Ganta, Suraj Reddy Alluri
 
-📝 Meeting Summary – Backend Volunteer Team (November 8)
+**📝 Meeting Summary – Backend Volunteer Team (November 19)**
 
  Topic: 
 
@@ -40,8 +40,9 @@ Rao demonstrated
 
 
 **✅ Action Items**
-🧑‍💻 Datta
-
+- Pallavi : Update 1.0 MVP pages for the engineers on call.
+- Mona : Connect with a senior team member on team 
+- 
 
 
 <details>
