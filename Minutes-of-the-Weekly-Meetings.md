@@ -11,7 +11,7 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 <details>
-<summary>December 12, 2025 @4pm PST</summary>
+<summary>December 03, 2025 @4pm PST</summary>
 
 ### Time:  
 - 4 PM - 5:10 PM PST (1 hour 10 mins) 
@@ -22,7 +22,7 @@ This page is designed to document weekly check-in updates where team members sha
 ### Attendees: 
 Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mandolkar, Ramya Magani, Srinidhi Ganta, Jahnavi Ravi, Jawaharnath Galli, Vanitha S
 
-### 📝 Meeting Summary – Backend Volunteer Team (December 12)**
+### 📝 Meeting Summary – Backend Volunteer Team (December 03)**
 
 ### 🔷 Topics Discussed: 
 
