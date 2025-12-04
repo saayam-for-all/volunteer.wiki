@@ -11,13 +11,42 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 <details>
+<summary>December 12, 2025 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 5:10 PM PST (1 hour 10 mins) 
+
+**Meeting Lead**
+- Pallavi Khabale
+
+**Attendees:** Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mandolkar, Ramya Magani, Srinidhi Ganta, Jahnavi Ravi, Jawaharnath Galli, Vanitha S
+
+**📝 Meeting Summary – Backend Volunteer Team (December 19)**
+
+ Topic: 
+
+**🔷 Topics Discussed**
+
+
+**Logic:**
+
+
+**🚧 Challenges Identified**
+
+
+**✅ Action Items**
+- Pallavi & Priyanka : 
+- Mona : 
+- 
+
+<details>
 <summary>November 19, 2025 @4pm PST</summary>
 
 ### Time:  
 - 4 PM - 5:00 PM PST ( 1 hour) 
 
 **Meeting Lead**
-- Pallavi Khabale
+- Pallavi Khabale: Update the 1.0 MVP pages with the names of engineers responsible (which are present in the call)
 
 **Attendees:** Rao Bhethanabotla, Pallavi Khabale, Abhinav, Keerthi Reddy, Mona Udasi, Nishchith Rao, Priyanka M, Ramya Magani, Sameer Yadav, Shreenidhi Acharya, Srinidhi Ganta, Suraj Reddy Alluri
 
@@ -26,24 +55,121 @@ This page is designed to document weekly check-in updates where team members sha
  Topic: 
 
 **🔷 Topics Discussed**
-
-
+1. AWS architecture for the Volunteer microservice (Lambda, VPC, S3, RDS).
+2. Root cause of Lambda → S3 access issues for profile picture delete.
+3. Environment design (Dev vs QA vs Prod, public vs private subnets, multi-region fallback).
+4. Expectations around IAM roles, security groups, VPC peering, and memory configuration for Spring Boot on Lambda.
+5. Project management hygiene:
+   i. Updating GitHub / Kanban tasks before meetings.
+   ii. Updating the 1.0 / 1.2 MVP pages with owners for each screen/feature.
+6. Individual task updates from team members (sign-off, notifications, address validation, bug fixes, profile features).
 
 **Logic:**
 
-Rao demonstrated 
+What Rao demonstrated:
+1. How Lambda Is Running Our Code
+The Volunteer microservice is packaged as a Spring Boot JAR (Tomcat / Netty app server).
+When deployed as a Lambda function, AWS:
+i. Chooses a virtual machine in an AWS-managed VPC, not in our own project VPC.
+ii. Needs to know minimum and maximum memory requirements for the JAR (MS / MX) so it can pick the right VM size.
 
+2. Why Local Works but Lambda Fails
+i. Local testing:
+Code uses access key + secret key configured via AWS credentials file.
+From AWS’s perspective, it behaves as if it is inside the same PSM account/VPC as S3 and the database.
+Result: S3 delete and DB operations work.
+ii. Lambda deployment:
+Lambda runs in a different VPC (AWS internal VPC).
+Our S3 buckets and database are in our project VPC (with public/private subnets).
+There is no VPC peering / shared security group / appropriate IAM role, so: Lambda cannot reach S3 or DB; S3 delete works locally but fails when executed as Lambda.
 
+3. Profile Picture Use Case
+User uploads profile picture on UI.
+Frontend calls API Gateway → Volunteer Lambda.
+Backend: Stores file path in DB; Stores actual image file in S3 (Virginia private bucket → user folder → profile.jpg).
+For delete: Lambda must: Read path from DB; Call S3 to delete the object.
+Current issue: Lambda’s S3 delete fails due to access / VPC / IAM configuration.
+
+4. VPC, Subnets, and Security
+Current Dev environment:
+DB is temporarily in public subnet (so local testing still works).
+In QA/Prod, DB will move to private subnet, so local direct DB access will no longer work.
+To allow Lambda to talk to S3/DB, we need:
+i. Correct VPC peering between AWS Lambda VPC and our project VPC.
+ii. Proper Security Groups that allow traffic between Lambda, DB and S3 endpoints.
+iii. IAM roles that give Lambda the necessary S3 permissions (GetObject, PutObject, DeleteObject) and DB access.
+Without these, people are “shooting in the dark” and will keep hitting access errors.
+
+5. Multi-Region & Resilience Concepts
+Regions (e.g. Virginia, Ireland) are like big geographic areas; each has multiple Availability Zones (data centres).
+Example: Using Parameter Store for configuration:
+i. Volunteer microservice should fetch config from Virginia.
+ii. If Virginia’s parameter store is unavailable, it should fall back to Ireland.
+Rao gave an analogy: Do not store “$100” in only one drawer. Keep a backup copy elsewhere. Same principle for configuration and critical files.
+Also referenced an AWS outage example involving race conditions and missing configuration files to stress the importance of redundancy.
 
 **🚧 Challenges Identified**
+1. Lambda–S3–DB Access Failing
+Suraj’s delete profile picture use case fails once deployed to Lambda.
+Root cause: Lambda VPC is separate from project VPC and missing:
+i. VPC peering
+ii. Correct Security Groups
+iii. IAM role permissions.
 
+2. Local vs Cloud Behaviour
+Code works locally because it uses PSM access keys and shares the account/VPC context.
+Team members are confused when “it works locally but not on AWS.”
 
+3. Configuration & Memory
+Lambda has not been explicitly given:
+i. Enough memory for Spring Boot JAR and embedded app server.
+ii. Clear architectural hints (jar vs container image, etc.).
+Risk: Lambda picking a VM too small to run the process.
+
+4. Process & Transparency
+Not all team members are:
+i. Updating GitHub tasks / Kanban before meetings.
+ii. Mapping their backend work to items on the 1.0 / 1.2 MVP pages.
+Some features (address validation, onboarding, profile features) don’t have clear ownership tagged on the doc.
 
 **✅ Action Items**
-- Pallavi : Update 1.0 MVP pages for the engineers on call.
-- Mona : Connect with a senior team member on team 
-- 
 
+- Pallavi : 
+Update 1.0 MVP pages for the engineers on call. Use input from Team Leads (Abhinav / Keerthi) to ensure mapping is correct
+Update MOMs
+Remind everyone: GitHub tasks must be updated before each weekly call.
+
+- Suraj : 
+Share the exact Lambda/S3 error message in the WhatsApp group (or task comments).
+Continue working with Krishna and Anmol on:
+i. IAM role for Lambda (S3 + DB permissions).
+ii. VPC peering / Security Group configuration so Lambda can talk to S3 and DB.
+After infra changes, retest profile picture delete via Postman and UI and update task status.
+
+- Keerthi:
+Complete the sign-off functionality including any S3 / AWS configuration needed.
+Document where sign-off fits on the 1.0 MVP page (probably under common header/notifications/profile areas).
+Once Lambda access issues are resolved, verify that sign-off works end-to-end and update GitHub with status and ETA.
+
+- Mona:
+Connect with a senior team member (preferably Abhinav) to: Review code changes for the current bug fix; Clarify any design or data flow questions.
+Target to: Progress or unblock the bug fix over the coming days; Update GitHub with realistic ETA and current status.
+
+- Abhinav:
+Support Suraj and Keerthi on: Packaging Spring Boot JAR for Lambda; Memory/MS/MX settings and architecture discussions.
+Help Mona review bug fix approach and confirm it aligns with backend design.
+Confirm where the “fetch user profile / trust score popup” feature should be mapped on the MVP page (likely under Profile).
+
+- Shreenidhi
+Continue work on GitHub Issue #85 (notifications):
+i. Use the newly created user table that Pallavi helped provision.
+ii. Integrate notifications logic with this table.
+Keep task updated with: Technical changes, Blockers (if any), Progress.
+
+- Everyone:
+Before the next meeting: Update your GitHub / Kanban task status.
+Ensure your name is present on the MVP page rows for the features you are actively working on.
+When blocked by AWS / infra issues: Share the exact error message (not just “it’s not working”) in WhatsApp or the task comments; Tag relevant people. 
 
 <details>
 <summary>August 13, 2025 @4pm PST</summary>
