@@ -8,6 +8,7 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.   
 
+</details>
 ---
 
 <details>
@@ -206,14 +207,15 @@ Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mando
 ### Time:  
 - 4 PM - 5:00 PM PST ( 1 hour) 
 
-**Meeting Lead**
+### Meeting Lead
 - Pallavi Khabale: Update the 1.0 MVP pages with the names of engineers responsible (which are present in the call)
 
-**Attendees:** Rao Bhethanabotla, Pallavi Khabale, Abhinav, Keerthi Reddy, Mona Udasi, Nishchith Rao, Priyanka M, Ramya Magani, Sameer Yadav, Shreenidhi Acharya, Srinidhi Ganta, Suraj Reddy Alluri
+### Attendees:
+Rao Bhethanabotla, Pallavi Khabale, Abhinav, Keerthi Reddy, Mona Udasi, Nishchith Rao, Priyanka M, Ramya Magani, Sameer Yadav, Shreenidhi Acharya, Srinidhi Ganta, Suraj Reddy Alluri
 
-**📝 Meeting Summary – Backend Volunteer Team (November 19)**
+### 📝 Meeting Summary – Backend Volunteer Team (November 19)
 
-**🔷 Topics Discussed**
+### 🔷 Topics Discussed
 1. AWS architecture for the Volunteer microservice (Lambda, VPC, S3, RDS).
 2. Root cause of Lambda → S3 access issues for profile picture delete.
 3. Environment design (Dev vs QA vs Prod, public vs private subnets, multi-region fallback).
@@ -223,7 +225,7 @@ Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mando
    ii. Updating the 1.0 / 1.2 MVP pages with owners for each screen/feature.
 6. Individual task updates from team members (sign-off, notifications, address validation, bug fixes, profile features).
 
-**🔷 Logic:**
+### 🔷 Logic:
 
 What Rao demonstrated:
 1. How Lambda Is Running Our Code
@@ -267,7 +269,7 @@ ii. If Virginia’s parameter store is unavailable, it should fall back to Irela
 Rao gave an analogy: Do not store “$100” in only one drawer. Keep a backup copy elsewhere. Same principle for configuration and critical files.
 Also referenced an AWS outage example involving race conditions and missing configuration files to stress the importance of redundancy.
 
-**🚧 Challenges Identified**
+### 🚧 Challenges Identified
 1. Lambda–S3–DB Access Failing
 Suraj’s delete profile picture use case fails once deployed to Lambda.
 Root cause: Lambda VPC is separate from project VPC and missing:
@@ -291,7 +293,7 @@ i. Updating GitHub tasks / Kanban before meetings.
 ii. Mapping their backend work to items on the 1.0 / 1.2 MVP pages.
 Some features (address validation, onboarding, profile features) don’t have clear ownership tagged on the doc.
 
-**✅ Action Items**
+### ✅ Action Items
 
 - Pallavi : 
 Update 1.0 MVP pages for the engineers on call. Use input from Team Leads (Abhinav / Keerthi) to ensure mapping is correct
@@ -329,6 +331,8 @@ Keep task updated with: Technical changes, Blockers (if any), Progress.
 Before the next meeting: Update your GitHub / Kanban task status.
 Ensure your name is present on the MVP page rows for the features you are actively working on.
 When blocked by AWS / infra issues: Share the exact error message (not just “it’s not working”) in WhatsApp or the task comments; Tag relevant people. 
+
+</details>
 
 <details>
 <summary>August 13, 2025 @4pm PST</summary>
@@ -441,7 +445,7 @@ Details: Ensure the backend uses scrollable cursor-based retrieval for result se
  Connect with Pallavi for finalizing user_skill_map schema and implementation approach.
 
 
-
+</details>
 
 
 
@@ -566,7 +570,7 @@ Contact HR for GitHub and project access.
 
 Begin beginner task setup after environment is fixed.
 
-
+</details>
 
 
 <details>
@@ -675,7 +679,7 @@ All Developers:
 
  Prepare GET and PUT API implementations for respective assigned tabs.
 
-
+</details>
 
 <details>
 <summary>June 25, 2025 @4pm PST</summary>
@@ -774,12 +778,7 @@ Rashmi
 * Working on frontend testing. Verifying which APIs are causing CORS errors.
 
 
-
-
-
-
-
-
+</details>
 
 
 
@@ -823,6 +822,8 @@ Has completed the task #74 https://github.com/saayam-for-all/volunteer/issues/74
 Pruthvi Raj:
 Has completed the task https://github.com/saayam-for-all/volunteer/issues/70
 Will work with amulya on common handler
+</details>
+
 
 <details>
 <summary>June 4, 2025 @4pm PST</summary>
@@ -895,7 +896,7 @@ Avoid direct S3 access from frontend; enforce backend-only data access model.
 
 Follow AppConfig + KMS strategy for secrets/configs in future deployments.
 
-
+</details>
 
 
 <details>
@@ -979,7 +980,7 @@ Vashishth:
 
 •	Will be picked up after Kanban is updated
 
-
+</details>
 
 <details>
 <summary>May 14, 2025 @4pm PST</summary>
@@ -1037,8 +1038,9 @@ Abhinav
 Monitor PR feedback on Org Details issue (#74)
 
 Update docs/comments if further clarification is requested. 
+</details>
 
----
+
 <details>
 <summary>May 7, 2025 @4pm PST</summary>
 
@@ -1117,7 +1119,7 @@ Rao explained how Cognito groups determine user dashboard views (beneficiary, st
 •	Paired on Issue #74 but yet to contribute code. Needs deeper technical understanding.
 
 
-
+</details> 
 ---
 
 <details>
@@ -1194,7 +1196,7 @@ Rao explained how Cognito groups determine user dashboard views (beneficiary, st
 * Confirm completion of Issue #70 and move to testing.
 * Share feature branch once pushed for review by the team.
 
-
+</details>
 
 
 <details>
@@ -1306,7 +1308,7 @@ Rao explained how Cognito groups determine user dashboard views (beneficiary, st
    *  Review and integrate skill update functionality.
    *  Create new task for Request and Volunteer Matching API (if not yet created).
 
-
+</details>
 
 <details>
 <summary>April 16, 2025 @4pm PST</summary>
@@ -1405,6 +1407,7 @@ Rao hinted future tasks will involve connecting your IDE to Kubernetes pods for 
 8. Create GitHub Task for Org Page:
 Assist Abhinav by either assigning an existing issue or creating a new GitHub task in the volunteer repo.
 
+</details>
 
 
 <details>
@@ -1437,6 +1440,7 @@ Action items:
 * Sreeja will be assigned a backend task once the task details (created by Mina) are clarified.
 * Prudhvi will continue working on Issue #69, and will reach out to Shefali for potential collaboration or code review coordination.
 
+</details>
 
 <details>
 <summary>April 2, 2025 @4pm PST</summary>
@@ -1467,7 +1471,7 @@ Action items:
 * Ramya to leverage the country field in the user table to determine the appropriate S3 storage region—store data in the Ireland region for EU users and Virginia for non-EU users.
 * Ramya to configure folder paths using environment variables for now, with a plan to transition this configuration to AWS SSM Parameter Store for improved security and scalability in the future.
 
-
+</details>
 
 <details>
 <summary>March 26, 2025 @4pm PST</summary>
@@ -1492,7 +1496,7 @@ Action Items:
 
 * Set up and monitor infrastructure for secure routing and failover: The DevOps team will configure and monitor Route 53 with API Gateway for secure traffic routing, including handling failovers through the Ireland region. Progress is being tracked via GitHub Issue #65 on the Kanban board.
 
-
+</details>
 
 <details>
 <summary>March 19, 2025 @4pm PST</summary>
@@ -1523,3 +1527,5 @@ Action Items:
 * Chirayu & Sai Charan to align the volunteer microservice architecture with the existing request microservice pattern (interface + implementation structure for Lambda APIs).
 * Team to explore and plan integration of distributed tracing tools (e.g., Kiali, Jaeger) for better observability and debugging.
 * Decision to be finalized on config storage strategy: Elasticache vs. AWS System Parameters, balancing performance, cost, and security.
+
+</details>
