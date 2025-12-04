@@ -13,7 +13,7 @@ This page is designed to document weekly check-in updates where team members sha
 <details>
 <summary>December 12, 2025 @4pm PST</summary>
 
-### Time:  
+## Time:  
 - 4 PM - 5:10 PM PST (1 hour 10 mins) 
 
 **Meeting Lead**
