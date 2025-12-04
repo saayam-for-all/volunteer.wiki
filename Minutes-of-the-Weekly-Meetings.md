@@ -13,13 +13,14 @@ This page is designed to document weekly check-in updates where team members sha
 <details>
 <summary>December 12, 2025 @4pm PST</summary>
 
-## Time:  
+### Time:  
 - 4 PM - 5:10 PM PST (1 hour 10 mins) 
 
-**Meeting Lead**
+### Meeting Lead
 - Pallavi Khabale
 
-**Attendees:** Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mandolkar, Ramya Magani, Srinidhi Ganta, Jahnavi Ravi, Jawaharnath Galli, Vanitha S
+### Attendees: 
+Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mandolkar, Ramya Magani, Srinidhi Ganta, Jahnavi Ravi, Jawaharnath Galli, Vanitha S
 
 ### 📝 Meeting Summary – Backend Volunteer Team (December 19)**
 
@@ -34,7 +35,7 @@ This page is designed to document weekly check-in updates where team members sha
 5. Reinforced PM responsibilities: attendance tracking, onboarding new volunteers, WhatsApp monitoring, and enforcing participation rules.
 
 ### Logic:
-### 1. Updating 1.0 MVP / Teams Page (Ownership and Matrix Management)
+**1. Updating 1.0 MVP / Teams Page (Ownership and Matrix Management)**
 
 - Wherever the 1.0 MVP / Teams sheet shows "volunteer" in a row, it must be replaced with:
   - Actual dev leads for that row.
@@ -49,7 +50,7 @@ This page is designed to document weekly check-in updates where team members sha
   - PMs can sign up for individual pages/rows as extra responsibility if they have bandwidth.
   - This is in addition to their usual project manager responsibilities.
 
-### 2. Volunteer Onboarding Flow and Skills Mapping
+**2. Volunteer Onboarding Flow and Skills Mapping**
 
 - Flow: become a volunteer → agree to terms → upload ID → select help categories/skills → set availability → review/approval.
 - UI requirements:
@@ -63,7 +64,7 @@ This page is designed to document weekly check-in updates where team members sha
   - A post-trigger process should convert the JSON into a mapping table optimised for searching volunteers by skills.
   - This post-trigger can be implemented on the DB side (for example, PL/SQL), without resending data from the microservice.
 
-### 3. Sign-off User Lambda, API Gateway and Security
+**3. Sign-off User Lambda, API Gateway and Security**
 
 - Keerthi has:
   - Implemented and deployed the Lambda handler.
@@ -80,7 +81,7 @@ This page is designed to document weekly check-in updates where team members sha
     - S3 objects.
   - If the front-end or another team needs to handle part of this logic, a GitHub task must be created and assigned to them.
 
-### 4. External Identity Providers (Google / LinkedIn / Others)
+**4. External Identity Providers (Google / LinkedIn / Others)**
 
 - Future direction:
   - Replace or complement "create account with email and password" with sign-in using external identity providers:
@@ -96,7 +97,7 @@ This page is designed to document weekly check-in updates where team members sha
   - Saayam must ensure PII is removed from its own systems (DB, S3, logs where applicable).
   - External IdP accounts are not deleted by Saayam; they are only unlinked.
 
-### 5. Notifications Microservice Requirements
+**5. Notifications Microservice Requirements**
 
 - Owner: Srinidhi (and another "Shreenidhi" – PMs must clarify exact identities and full names).
 - Storage:
@@ -118,7 +119,7 @@ This page is designed to document weekly check-in updates where team members sha
   - All dashboards (beneficiary, volunteer, steward, admin) should display notification count.
   - New notifications should be visually distinguished (similar to LinkedIn).
 
-### 6. Project Manager Responsibilities and Attendance
+**6. Project Manager Responsibilities and Attendance**
 
 - Minutes and attendance:
   - Last week and this week’s MOM must be documented in the Wiki.
@@ -197,6 +198,9 @@ This page is designed to document weekly check-in updates where team members sha
 - Maintain attendance records and identify members who have missed two consecutive meetings without communication.
 - Share the inactivity list with HR contacts (for example, Teja, Anisha) for potential removal.
 - Help onboard new volunteers by assigning beginner and future tasks.
+
+</details>
+
 
 <details>
 <summary>November 19, 2025 @4pm PST</summary>
