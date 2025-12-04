@@ -23,7 +23,7 @@ This page is designed to document weekly check-in updates where team members sha
 
 **📝 Meeting Summary – Backend Volunteer Team (December 19)**
 
- Topic: 
+### Topic: 
 
 **🔷 Topics Discussed**
 
@@ -33,7 +33,7 @@ This page is designed to document weekly check-in updates where team members sha
 4. Defined how notifications must work end-to-end: schema, APIs, last-visit logic, and UI behaviour similar to LinkedIn.
 5. Reinforced PM responsibilities: attendance tracking, onboarding new volunteers, WhatsApp monitoring, and enforcing participation rules.
 
-**Logic:**
+### Logic:
 ### 1. Updating 1.0 MVP / Teams Page (Ownership and Matrix Management)
 
 - Wherever the 1.0 MVP / Teams sheet shows "volunteer" in a row, it must be replaced with:
@@ -138,25 +138,41 @@ This page is designed to document weekly check-in updates where team members sha
     - Share the Zoom link.
     - Remind everyone to update GitHub tasks before the meeting.
 
-**🚧 Challenges Identified**
+### 🚧 Challenges Identified
+- Unassigned ownership in the 1.0 MVP sheet  
+  Many rows still show "volunteer" instead of real names. Leads and PM columns remain incomplete.
 
+- API Gateway endpoints not secured  
+  The sign-off Lambda API was deployed without a Cognito authorizer due to missing IAM permissions.
 
-**✅ Action Items**
+- Incomplete PII deletion flow  
+  The sign-off process does not fully remove user data from Cognito, DB tables, and S3. Some responsibilities belong to the web-app team but no GitHub issues have been created.
 
-### Ramya
+- Attendance and participation gaps  
+  Several members are missing meetings without communication or GitHub task updates, impacting progress tracking.
+
+- Schema dependency blocking backend work  
+  Ramya is waiting for the finalised user-skills schema before continuing development.
+
+- Terminology inconsistencies  
+  Terms like “sign out,” “sign off,” and “logout” are being used interchangably, creating confusion in API naming and expectations.
+
+### ✅ Action Items
+
+**Ramya**
 
 - Implement backend logic for storing volunteer skills JSON in Volunteer Microservice once schema is finalised.
 - Coordinate with Pallavi(db) on post-trigger mapping logic.
 - Act as lead for volunteer backend work.
 
-### Keerthi, Nishchith
+**Keerthi, Nishchith**
 
 - Resolve IAM role permission issues with the security team for the sign-off Lambda.
 - Test Lambda and API Gateway end-to-end.
 - Ensure the API Gateway endpoint is secured with Cognito.
 - Raise GitHub issues for any required front-end or Cognito changes that are out of scope of the current task.
 
-### Srinidhi
+**Srinidhi**
 
 - Sync with the other "Shreenidhi" on notifications to avoid duplicate work.
 - Implement the notifications APIs:
@@ -164,7 +180,7 @@ This page is designed to document weekly check-in updates where team members sha
   - Fetch and mark notifications as read.
 - Ensure APIs support all dashboards and can distinguish new vs read notifications.
 
-### All PMs (Pallavi / Priyanka / Datta / Siddhi/ Kaushika)
+**All PMs (Pallavi / Priyanka / Datta / Siddhi/ Kaushika)**
 
 - Monitor WhatsApp and ensure questions receive responses within 24 hours.
 - Enforce meeting participation rules (2-week no-show → removal path with HR and leadership).
