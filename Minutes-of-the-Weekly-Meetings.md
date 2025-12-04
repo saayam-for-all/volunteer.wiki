@@ -27,17 +27,160 @@ This page is designed to document weekly check-in updates where team members sha
 
 **🔷 Topics Discussed**
 
+1. Rao walked the team through how to maintain the 1.0 MVP / Teams page, especially mapping ownership for each UI page and microservice (matrix management).
+2. Clarified volunteer onboarding flow, skills storage, and mapping table logic between UI, volunteer microservice, and DB.
+3. Reviewed progress on sign-off user Lambda + API Gateway and stressed security with Cognito and PII deletion.
+4. Defined how notifications must work end-to-end: schema, APIs, last-visit logic, and UI behaviour similar to LinkedIn.
+5. Reinforced PM responsibilities: attendance tracking, onboarding new volunteers, WhatsApp monitoring, and enforcing participation rules.
 
 **Logic:**
+### 1. Updating 1.0 MVP / Teams Page (Ownership and Matrix Management)
 
+- Wherever the 1.0 MVP / Teams sheet shows "volunteer" in a row, it must be replaced with:
+  - Actual dev leads for that row.
+  - Actual project manager(s) for that row.
+- Use the Teams Wiki page:
+  - Find the Volunteer Microservice project row.
+  - Confirm leads for:
+    - Volunteer Microservice overall.
+    - Key areas such as notifications and skills.
+- Ramya is confirmed as a lead for volunteer microservices.
+- Matrix management:
+  - PMs can sign up for individual pages/rows as extra responsibility if they have bandwidth.
+  - This is in addition to their usual project manager responsibilities.
+
+### 2. Volunteer Onboarding Flow and Skills Mapping
+
+- Flow: become a volunteer → agree to terms → upload ID → select help categories/skills → set availability → review/approval.
+- UI requirements:
+  - When a top-level category is selected, all child skills under it should be auto-selected.
+  - Users should be able to unselect individual child skills they do not want.
+- Backend requirements:
+  - Selected help categories must be sent to Volunteer Microservice as a JSON object.
+  - JSON should contain the numeric IDs of help categories (for example, "2.5" for a specific sub-skill), and optionally the English label.
+  - Before approval, store the skills JSON as-is.
+- After the volunteer is approved:
+  - A post-trigger process should convert the JSON into a mapping table optimised for searching volunteers by skills.
+  - This post-trigger can be implemented on the DB side (for example, PL/SQL), without resending data from the microservice.
+
+### 3. Sign-off User Lambda, API Gateway and Security
+
+- Keerthi has:
+  - Implemented and deployed the Lambda handler.
+  - Configured the API in API Gateway, but is blocked by IAM role permissions.
+- API design:
+  - API name and path should clearly describe the purpose (for example, `/volunteer/signoff-user`).
+- Security:
+  - Every API exposed via API Gateway must be secured with a Cognito authorizer.
+  - No public, unauthenticated access should be possible.
+- PII and account deletion:
+  - Sign-off must ensure user data is removed from:
+    - Cognito (where relevant).
+    - Database tables.
+    - S3 objects.
+  - If the front-end or another team needs to handle part of this logic, a GitHub task must be created and assigned to them.
+
+### 4. External Identity Providers (Google / LinkedIn / Others)
+
+- Future direction:
+  - Replace or complement "create account with email and password" with sign-in using external identity providers:
+    - Google, LinkedIn, etc.
+- Rationale:
+  - Reduce PII stored by Saayam.
+  - Increase user trust by relying on trusted providers.
+- Flow:
+  - Cognito uses external IdPs only for authentication.
+  - After authentication, Cognito supplies basic attributes (for example, name, email).
+  - A post-signup trigger creates a user record in the Saayam database with a unique user ID.
+- Sign-off in an external IdP scenario:
+  - Saayam must ensure PII is removed from its own systems (DB, S3, logs where applicable).
+  - External IdP accounts are not deleted by Saayam; they are only unlinked.
+
+### 5. Notifications Microservice Requirements
+
+- Owner: Srinidhi (and another "Shreenidhi" – PMs must clarify exact identities and full names).
+- Storage:
+  - Notifications for a user are stored in a notifications table.
+  - Multiple microservices can write notifications into this table.
+- API requirements:
+
+  1. Get count of new notifications:
+     - Input: user ID and (implicitly or explicitly) last visit time.
+     - Output: number of new notifications since the last visit.
+     - If count is 0, UI shows no badge; if count is greater than 0, UI shows a badge or red mark.
+
+  2. Get notifications list and mark as read:
+     - Return a list of notifications for the user.
+     - Indicate which notifications are new vs read (for example, a flag).
+     - Provide a way for the UI to mark notifications as read and update last visit time.
+
+- UI expectations:
+  - All dashboards (beneficiary, volunteer, steward, admin) should display notification count.
+  - New notifications should be visually distinguished (similar to LinkedIn).
+
+### 6. Project Manager Responsibilities and Attendance
+
+- Minutes and attendance:
+  - Last week and this week’s MOM must be documented in the Wiki.
+  - Attendance for each meeting must be recorded.
+  - Members who miss two consecutive meetings without communication should be flagged for removal.
+- Participation rules:
+  - If a member cannot attend, they should:
+    - Send a message with a reason.
+    - Update their GitHub tasks before the meeting.
+  - Two weeks of no-show and no updates → candidate for removal from the group (via HR and leadership).
+- WhatsApp and communication:
+  - PMs are responsible for monitoring group messages.
+  - Questions must receive some response within 24 hours.
+- Meeting reminders:
+  - One day before each backend meeting, PMs should:
+    - Post a reminder in the organisation channels.
+    - Share the Zoom link.
+    - Remind everyone to update GitHub tasks before the meeting.
 
 **🚧 Challenges Identified**
 
 
 **✅ Action Items**
-- Pallavi & Priyanka : 
-- Mona : 
-- 
+
+### Ramya
+
+- Implement backend logic for storing volunteer skills JSON in Volunteer Microservice once schema is finalised.
+- Coordinate with Pallavi(db) on post-trigger mapping logic.
+- Act as lead for volunteer backend work.
+
+### Keerthi, Nishchith
+
+- Resolve IAM role permission issues with the security team for the sign-off Lambda.
+- Test Lambda and API Gateway end-to-end.
+- Ensure the API Gateway endpoint is secured with Cognito.
+- Raise GitHub issues for any required front-end or Cognito changes that are out of scope of the current task.
+
+### Srinidhi
+
+- Sync with the other "Shreenidhi" on notifications to avoid duplicate work.
+- Implement the notifications APIs:
+  - New notifications count since last visit.
+  - Fetch and mark notifications as read.
+- Ensure APIs support all dashboards and can distinguish new vs read notifications.
+
+### All PMs (Pallavi / Priyanka / Datta / Siddhi/ Kaushika)
+
+- Monitor WhatsApp and ensure questions receive responses within 24 hours.
+- Enforce meeting participation rules (2-week no-show → removal path with HR and leadership).
+- Update 1.0 MVP / Teams page:
+  - Replace "volunteer" placeholders with actual names (leads and owners).
+- Create GitHub tasks for:
+  - Sign-off user data deletion (DB + S3).
+  - Sign-off coordination with external IdPs / Cognito.
+  - Notifications integration with dashboards, if not already present.
+- Coordinate project management duties with Priyanka (attendance, reminders, onboarding).
+- Update the Wiki:
+  - Add MOM for the previous backend meeting.
+  - Add MOM for this meeting.
+- Maintain attendance records and identify members who have missed two consecutive meetings without communication.
+- Share the inactivity list with HR contacts (for example, Teja, Anisha) for potential removal.
+- Help onboard new volunteers by assigning beginner and future tasks.
 
 <details>
 <summary>November 19, 2025 @4pm PST</summary>
