@@ -24,9 +24,7 @@ Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mando
 
 ### 📝 Meeting Summary – Backend Volunteer Team (December 19)**
 
-### Topic: 
-
-**🔷 Topics Discussed**
+### 🔷 Topics Discussed: 
 
 1. Rao walked the team through how to maintain the 1.0 MVP / Teams page, especially mapping ownership for each UI page and microservice (matrix management).
 2. Clarified volunteer onboarding flow, skills storage, and mapping table logic between UI, volunteer microservice, and DB.
@@ -34,7 +32,7 @@ Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mando
 4. Defined how notifications must work end-to-end: schema, APIs, last-visit logic, and UI behaviour similar to LinkedIn.
 5. Reinforced PM responsibilities: attendance tracking, onboarding new volunteers, WhatsApp monitoring, and enforcing participation rules.
 
-### Logic:
+### 🔷 Logic:
 **1. Updating 1.0 MVP / Teams Page (Ownership and Matrix Management)**
 
 - Wherever the 1.0 MVP / Teams sheet shows "volunteer" in a row, it must be replaced with:
@@ -215,8 +213,6 @@ Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mando
 
 **📝 Meeting Summary – Backend Volunteer Team (November 19)**
 
- Topic: 
-
 **🔷 Topics Discussed**
 1. AWS architecture for the Volunteer microservice (Lambda, VPC, S3, RDS).
 2. Root cause of Lambda → S3 access issues for profile picture delete.
@@ -227,7 +223,7 @@ Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mando
    ii. Updating the 1.0 / 1.2 MVP pages with owners for each screen/feature.
 6. Individual task updates from team members (sign-off, notifications, address validation, bug fixes, profile features).
 
-**Logic:**
+**🔷 Logic:**
 
 What Rao demonstrated:
 1. How Lambda Is Running Our Code
