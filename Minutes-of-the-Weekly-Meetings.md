@@ -21,7 +21,7 @@ This page is designed to document weekly check-in updates where team members sha
 
 **Attendees:** Rao Bhethanabotla, Pallavi Khabale, Keerthi Reddy, Nishchith Rao, Priyanka Mandolkar, Ramya Magani, Srinidhi Ganta, Jahnavi Ravi, Jawaharnath Galli, Vanitha S
 
-**📝 Meeting Summary – Backend Volunteer Team (December 19)**
+### 📝 Meeting Summary – Backend Volunteer Team (December 19)**
 
 ### Topic: 
 
