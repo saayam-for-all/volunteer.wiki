@@ -9,6 +9,81 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.   
 
 ---
+<details>
+<summary>January 14, 2026 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 4:30 PM PST (30 mins) 
+
+### Meeting Lead
+- Pallavi Khabale
+
+### Attendees: 
+Pallavi Khabale, Priyanka Mandolkar, Keerthi Reddy, Shreenidhi Acharya, Ramya Magani, Suraj Alluri, Abhinav Kapa, Jahnavi Ravi, Vashishth Goswami, Kruthika Reddy Murthy, Divya Ann Kurien, Gnana Manikanti
+
+### 📝 Meeting Summary – Backend Volunteer Team (January 14)**
+
+### 🔷 Topics Discussed: 
+
+1. MoM documentation support and Table of Contents walkthrough to new PM.
+2. Current task load and status updates from backend team leads.
+3. Progress on open tasks: APIs, notifications, profile path, and skill-based volunteer matching.
+4. New backend validation requirements shared by Rao.
+5. Task assignment and onboarding for new volunteers.
+6. GitHub issue creation and ownership clarification.
+
+### 🔷 Logic:
+**1. MoM Documentation Support**
+- Priyanka asked assistance with editing the Table of Contents while adding MoMs, as only the left column was getting updated. Pallavi acknowledged the issue and suggested reviewing it together later via screen share.
+
+**2. API Development & Integration**
+- Several APIs have been completed and shared with Rashmi for testing. Integration with the frontend has not yet started. Abhinav will follow up with Rashmi to confirm testing status and next steps.
+
+**3. Notifications Feature**
+- The notifications feature is a shared work item between Srinidhi and Sreenidhi. They are both working on handling the implementation and working on testing. Rao shared an additional requirement stating that when a user clicks on a notification, both old and new notifications should be visible. This requirement does not appear to be documented in GitHub, so the team agreed to check for an existing issue and create a new one if needed.
+
+**4. Profile Validation API (New Requirement)**
+- A new backend validation API is required before allowing users to create a request or register as a volunteer. The validation should ensure that the user’s profile includes first name, last name, email ID, phone number, and country. Currently, this data is stored only in Cognito and not fully persisted in the backend database. The team needs to coordinate with Rashmi to confirm how and when Cognito data can be synced to the DB. Once available, a simple backend validation check will be implemented.
+
+**5. Secondary Beneficiary Validation (New Requirement)**
+- When a user creates a request on behalf of someone else, the backend must validate whether the beneficiary already exists in the database. This validation will be based on first name, last name, and email ID. If the beneficiary exists, the system will confirm the user; otherwise, the request will proceed by treating the beneficiary as a guest user.
+
+**6. Volunteer Matching (Issue #4)**
+- The volunteer matching algorithm (Issue #4) was previously assigned to Vashishth by Rao, but the requirements are currently unclear. He is working on this task but requested additional help. Kruthika and Divya were assigned to collaborate, and the team was advised to attend Rao’s Wednesday morning scrum meetings for better clarity on expectations.
+
+**7. Skill-Based Volunteer Display (Issue #93)**
+- Ramya is working on fetching volunteers based on skill matching. Earlier progress was blocked due to database dependency, which is now resolved. Janhvi is collaborating with Ramya and is currently learning and contributing to the implementation.
+
+### 🚧 Challenges Identified
+- New requirements need to be documented and created in Github.
+- Issue #4 needs clearer context and documentation to start effectively for new volunteers.
+- Couple of tasks are in testing and are dependent.
+
+### ✅ Action Items
+
+**Keerthi**
+
+- Create GitHub issues with PMs for newly discussed requirements if they do not already exist.
+- Either above or Share clear issue titles and descriptions based on Rao’s explanations.
+
+**Suraj**
+
+- Complete Lambda testing for profile path API changes with Katie.
+- Share finalized APIs with the frontend team.
+- Replicate approved document upload logic in the request microservice.
+
+**Ramya**
+- Continue development of the skill-based volunteer matching API (Issue #93).
+
+**Vashisht, Kritika, Divya**
+- Collaborate on Volunteer Matching Algorithm (Issue #4).
+- Attend Rao’s morning scrum calls for requirement clarity.
+
+**Janhavi**
+- Continue collaborating with Ramya on Issue #93.
+
+</details>
+
 
 <details>
 <summary>December 03, 2025 @4pm PST</summary>
