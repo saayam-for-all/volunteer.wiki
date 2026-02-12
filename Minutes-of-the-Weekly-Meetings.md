@@ -6,7 +6,17 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 ## Table of Contents  
-- Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.   
+- Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.  
+
+---
+<details>
+<summary> February 11th, 2026 @4pm PST</summary>
+
+Time: 4:00 PM – 4:30 PM PST (30 mins)
+Meeting Lead: Priyanka Mandolkar
+
+Attendees:
+Priyanka Mandolkar, Ramya Magani, Suraj Alluri, Gopi Kotafiya, Keertha Bojja, Harshit B 
 
 ---
 <details>
