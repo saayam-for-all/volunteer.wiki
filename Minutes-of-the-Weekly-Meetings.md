@@ -17,6 +17,67 @@ Meeting Lead: Priyanka Mandolkar
 
 Attendees:
 Priyanka Mandolkar, Ramya Magani, Suraj Alluri, Gopi Kotafiya, Keertha Bojja, Harshit B 
+🔷 Topics Discussed:
+
+Profile picture feature completion & testing status
+Test branch readiness & PR approval
+Next steps after functional testing
+Translator Preferences task clarification
+Availability tab issue creation
+GitHub task ownership & onboarding
+Scrum participation schedule
+
+🔷 Logic:
+1️⃣ Profile Picture Feature – Status
+The upload/view/delete functionality is fully implemented and integrated with Amazon Cognito, AWS Lambda, Amazon API Gateway, and Amazon S3.
+Backend testing is complete. Frontend testing is ongoing with no issues reported so far.
+
+2️⃣ Branch & Testing Update
+All updates are merged into the test branch.
+New test cases were noticed, but clarity is needed on whether they must be executed.
+Team discussed starting automated regression testing pending confirmation.
+
+3️⃣ PR & Dependency Updates
+A PR is pending approval.
+Recent code updates required minor adjustments due to shared method changes.
+Redeployment completed and validated successfully with frontend.
+
+4️⃣ Translator Preferences Task
+Work has begun but requirements are unclear.
+BA Soumya Prasad has been contacted for clarification.
+Development will proceed once requirements are confirmed.
+
+5️⃣ Availability Tab Task
+The GitHub issue for the Availability Tab is not yet visible.
+Team advised to request Pallavi to create the issue before starting development.
+Contributors should work from the test branch and use Postman for API validation.
+
+6️⃣ Issue Ownership Clarification
+Issue #118 status is unclear.
+It may already be in progress by Ramkirti, but no recent updates are available.
+Team will confirm ownership and progress before reassigning.
+
+7️⃣ Scrum Participation
+Backend-focused scrums led by Rao are held on:
+Wednesdays
+Fridays
+New team members are encouraged to attend for clarity and support.
+
+🚧 Challenges Identified
+
+Some requirements not fully documented
+Unclear next steps after current testing phase
+Task ownership confusion in GitHub
+
+### ✅ Action Items
+
+Rahul | Confirm next steps & regression testing
+Reviewer | Approve pending PR
+Soumya (BA) | Share Translator Preferences requirements
+Pallavi | Create Availability Tab GitHub issue
+Team | Confirm status of Issue #118
+All Developers | Update GitHub issues with progress
+
 
 ---
 <details>
