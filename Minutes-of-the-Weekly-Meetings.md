@@ -10,7 +10,7 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
-<summary>January 14, 2026 @4pm PST</summary>
+<summary>February 18, 2026 @4pm PST</summary>
 
 ### Time:  
 - 4 PM - 4:30 PM PST (30 mins) 
