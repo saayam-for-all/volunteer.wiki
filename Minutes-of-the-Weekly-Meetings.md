@@ -78,6 +78,7 @@ Pallavi | Create Availability Tab GitHub issue
 Team | Confirm status of Issue #118
 All Developers | Update GitHub issues with progress
 
+</details>
 
 ---
 <details>
