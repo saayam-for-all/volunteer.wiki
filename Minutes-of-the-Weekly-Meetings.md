@@ -38,14 +38,11 @@ If the frontend requirements are not clarified during the week, the plan is to *
 4. **Volunteer Repository Task Cleanup**  
 Several contributors have recently left the project, leaving a number of tasks still marked as in progress. The issue board will be **reviewed and cleaned up**, and an updated list of unfinished tasks will be shared so that the team can redistribute work accordingly.
 
-
 ### 🔷 Logic
 
 - The current MVP release targets **North American deployment only**, so EU-specific database handling is not required immediately.
 - Priority should remain on **core functionality needed for MVP**, including notifications, profile page functionality, and sign-up/volunteer onboarding flows.
 - Once these features move into the **testing phase**, secondary improvements and infrastructure-related tasks can be addressed.
-
----
 
 ### 🚧 Challenges Identified
 
@@ -57,8 +54,6 @@ Several contributors have recently left the project, leaving a number of tasks s
 
 3. **Task Ownership Gaps**  
    Some tasks remain incomplete because previous contributors have left the project, creating uncertainty around the implementation status and ownership of certain features.
-
----
 
 ### ✅ Action Items
 
