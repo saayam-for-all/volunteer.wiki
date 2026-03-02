@@ -138,16 +138,16 @@ All Developers | Update GitHub issues with progress
 </details>
 
 <details>
-### Meeting Minutes – Backend Volunteer Team
+<summary>January 28, 2026 @4pm PST</summary>
 
-**Date:** January 28, 2026  
-**Time:** 4:00 PM – 4:30 PM PST (30 mins)  
-**Meeting Lead:** Pallavi Khabale  
+### Time:  
+- 4 PM - 4:30 PM PST (30 mins) 
 
-**Attendees:**   
-Gauri, Suraj Alluri, Sanjana Vegesna, Keerthi Reddy, Srinidhi Ganta
+### Meeting Lead
+- Pallavi Khabale
 
----
+### Attendees: 
+Pallavi Khabale, Gauri, Suraj Alluri, Sanjana Vegesna, Keerthi Reddy, Srinidhi Ganta, Priyanka Mandolkar, Linda Sunil, Shreenidhi Acharya
 
 ### 📝 Meeting Summary
 
@@ -166,18 +166,14 @@ The organization details functionality appears to have been implemented earlier,
 5. **Open Tasks and Work Allocation**  
 The team currently has **five open tasks remaining**, while others are in progress. Contributors with available bandwidth were encouraged to review the to-do list and begin working on any pending items. Additional requirement clarifications are being requested from the Business Analyst to improve task documentation.
 
----
-
-## 🔷 Logic
+### 🔷 Logic
 
 - Development progress is being tracked feature by feature to ensure APIs are fully implemented before being handed off to the frontend team.
 - Contributors are encouraged to pick up open tasks proactively, even if some requirements are incomplete, and clarify them through scrum discussions when needed.
 - Coordination between contributors working on related tasks (such as skills and volunteer matching) is important to avoid duplicate efforts.
 - Unit testing is now expected during development using a **curl-based testing approach**, as recommended by the technical lead.
 
----
-
-## 🚧 Challenges Identified
+### 🚧 Challenges Identified
 
 1. **Environment Issues Preventing API Testing**  
    Some completed APIs cannot be fully validated due to environment configuration issues.
@@ -191,9 +187,8 @@ The team currently has **five open tasks remaining**, while others are in progre
 4. **Coordination Between Contributors**  
    Some contributors are working on similar tasks without clear coordination, which may lead to duplicated work.
 
----
 
-## ✅ Action Items
+### ✅ Action Items
 
 1. Assist with resolving environment issues to complete testing of the Personal Info API.
 2. Follow up with contributors responsible for skills, identity document, and availability features to confirm progress and avoid overlapping work.
