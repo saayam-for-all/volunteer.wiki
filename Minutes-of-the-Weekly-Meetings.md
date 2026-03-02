@@ -80,7 +80,6 @@ All Developers | Update GitHub issues with progress
 
 </details>
 
----
 <details>
 <summary>January 14, 2026 @4pm PST</summary>
 
