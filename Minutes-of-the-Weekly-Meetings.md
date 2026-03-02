@@ -21,28 +21,25 @@ This page is designed to document weekly check-in updates where team members sha
 ### Attendees: 
 Pallavi Khabale, Mehnaz Sheikh, Jahnavi Ravi, Ramya Magani, Srinidhi Ganta, Keerthi Reddy, Shreenidhi Acharya
 
----
+### 📝 Meeting Summary
 
-## 📝 Meeting Summary
-
-**Preferences API Discussion**  
+1. **Preferences API Discussion**  
 A discussion took place regarding the profile page preferences functionality. It was clarified that the feature is **not currently critical**. The backend requirement from the volunteer service is limited to ensuring that preference selections can be **retrieved and saved using GET and PUT REST APIs**.  
 Since a broader API already returns user profile data (which includes preferences), there is uncertainty about whether a dedicated preferences API is required. The item will remain **on hold until further clarification from the frontend team**.
 
-**Availability Tab Priority**  
+2. **Availability Tab Priority**  
 The availability step in the volunteer onboarding process was discussed. It was confirmed that this functionality is **not a priority at the moment**, as the Request Microservices team currently has multiple open tasks and is behind schedule.  
 The team will **focus on completing existing volunteer service tasks first**, and may support the Request microservices team if additional bandwidth becomes available.
 
-**Issue #93 – Volunteer Matching & Skills API**  
+3. **Issue #93 – Volunteer Matching & Skills API**  
 Work on Issue #93 is largely completed and has been tested locally. Remaining work involves confirming the structure and usage of APIs related to the **profile skills section** with the frontend team.  
 If the frontend requirements are not clarified during the week, the plan is to **push the completed volunteer matching changes to testing and move them to production**, while postponing the remaining profile skills API work.
 
-**Volunteer Repository Task Cleanup**  
+4. **Volunteer Repository Task Cleanup**  
 Several contributors have recently left the project, leaving a number of tasks still marked as in progress. The issue board will be **reviewed and cleaned up**, and an updated list of unfinished tasks will be shared so that the team can redistribute work accordingly.
 
----
 
-## 🔷 Logic
+### 🔷 Logic
 
 - The current MVP release targets **North American deployment only**, so EU-specific database handling is not required immediately.
 - Priority should remain on **core functionality needed for MVP**, including notifications, profile page functionality, and sign-up/volunteer onboarding flows.
@@ -50,7 +47,7 @@ Several contributors have recently left the project, leaving a number of tasks s
 
 ---
 
-## 🚧 Challenges Identified
+### 🚧 Challenges Identified
 
 1. **API Gateway Authorization Issue**  
    Attempts to call the API Gateway through Postman are failing with an **unauthorized request error**, and the request is not reaching the Lambda function. This likely relates to authorization headers or token configuration.
@@ -63,7 +60,7 @@ Several contributors have recently left the project, leaving a number of tasks s
 
 ---
 
-## ✅ Action Items
+### ✅ Action Items
 
 1. Review and clean up the volunteer repository issues to identify unfinished tasks and clarify their current implementation status.
 2. Share an updated list of pending tasks in the volunteer team group so contributors can pick up remaining work.
@@ -74,6 +71,7 @@ Several contributors have recently left the project, leaving a number of tasks s
 </details>
 
 <details>
+
 <summary> February 11th, 2026 @4pm PST</summary>
 
 Time: 4:00 PM – 4:30 PM PST (30 mins)
