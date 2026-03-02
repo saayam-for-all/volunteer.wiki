@@ -138,6 +138,73 @@ All Developers | Update GitHub issues with progress
 </details>
 
 <details>
+### Meeting Minutes – Backend Volunteer Team
+
+**Date:** January 28, 2026  
+**Time:** 4:00 PM – 4:30 PM PST (30 mins)  
+**Meeting Lead:** Pallavi Khabale  
+
+**Attendees:**   
+Gauri, Suraj Alluri, Sanjana Vegesna, Keerthi Reddy, Srinidhi Ganta
+
+---
+
+### 📝 Meeting Summary
+
+1. **Profile & Personal Information Features**  
+Updates were discussed regarding the profile-related functionality, including personal information and password change features. The implementation for most parts is completed; however, the **Personal Info API is still pending testing** due to environment issues. Assistance will be coordinated to help complete the testing process and validate the remaining API functionality.
+
+2. **Create User API & Sign-off Updates**  
+The previously broken **Create User API** has been fixed and updated for frontend use. Additional modifications suggested by the frontend team were implemented and shared. Updates were also made to the **sign-off API**, and the revised version has been provided to the frontend team for integration.
+
+3. **Profile Picture API Testing**  
+The APIs for the **profile picture functionality** have been tested through Lambda and API Gateway and are currently functioning correctly. Some changes requested by the frontend team were implemented, and the APIs are currently under review. Once confirmation is received, the feature is expected to move toward completion.
+
+4. **Organization Details Page**  
+The organization details functionality appears to have been implemented earlier, and the related API is visible in the API Gateway. However, the feature is still in the **testing stage**, and follow-ups are ongoing to confirm the final implementation status.
+
+5. **Open Tasks and Work Allocation**  
+The team currently has **five open tasks remaining**, while others are in progress. Contributors with available bandwidth were encouraged to review the to-do list and begin working on any pending items. Additional requirement clarifications are being requested from the Business Analyst to improve task documentation.
+
+---
+
+## 🔷 Logic
+
+- Development progress is being tracked feature by feature to ensure APIs are fully implemented before being handed off to the frontend team.
+- Contributors are encouraged to pick up open tasks proactively, even if some requirements are incomplete, and clarify them through scrum discussions when needed.
+- Coordination between contributors working on related tasks (such as skills and volunteer matching) is important to avoid duplicate efforts.
+- Unit testing is now expected during development using a **curl-based testing approach**, as recommended by the technical lead.
+
+---
+
+## 🚧 Challenges Identified
+
+1. **Environment Issues Preventing API Testing**  
+   Some completed APIs cannot be fully validated due to environment configuration issues.
+
+2. **Lack of Clarity on Task Ownership**  
+   Certain tasks appear partially implemented but do not have clear ownership or current status.
+
+3. **AWS Access for Testing**  
+   Testing for some APIs requires AWS access (S3, Lambda), which must be requested through the DevSecOps process.
+
+4. **Coordination Between Contributors**  
+   Some contributors are working on similar tasks without clear coordination, which may lead to duplicated work.
+
+---
+
+## ✅ Action Items
+
+1. Assist with resolving environment issues to complete testing of the Personal Info API.
+2. Follow up with contributors responsible for skills, identity document, and availability features to confirm progress and avoid overlapping work.
+3. Share AWS access request information required for deploying and testing APIs through Lambda and S3.
+4. Encourage contributors to pick up tasks from the remaining open issues and begin implementation where possible.
+5. Ensure unit testing is performed during development using the curl-based testing approach before sharing APIs with the frontend team.
+6. Clean up inactive contributors from the team group and update task ownership where required.
+
+</details>
+
+<details>
 <summary>January 14, 2026 @4pm PST</summary>
 
 ### Time:  
