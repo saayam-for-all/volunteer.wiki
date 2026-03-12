@@ -10,6 +10,66 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+<summary>March 04, 2026 @4pm PST</summary>
+
+### Time:  
+- 4 PM - 4:30 PM PST (30 mins) 
+
+### Meeting Lead
+- Kaushika, Pallavi Khabale
+
+### Attendees: 
+Kaushika, Pallavi Khabale,...
+
+### 📝 Meeting Summary
+
+1. **Preferences API Update**
+Work has started on implementing the Preferences tab API. During development, discrepancies were discovered between the fields displayed in the UI and the fields available in the database. Some required fields are currently missing in the database schema. The database team has been contacted to create the necessary fields so the API implementation can proceed. Once the schema is updated, the API implementation and deployment will continue.
+
+2. **Volunteer Microservice Task Status**
+The team reviewed the current GitHub issues and task assignments. Some issues are still assigned to contributors who are no longer part of the project, creating confusion regarding ownership and progress. These issues will be reviewed and reassigned where necessary.
+
+3. **Communication Between Request and Volunteer Microservices**
+The issue related to communication between the Request Microservice and Volunteer Microservice appears to have been completed previously. The implementation was pushed to the repository by an earlier contributor, but verification is still required before marking the issue as completed.
+
+4. **Personal Info API**
+The Personal Info API task has recently been picked up by a contributor. Implementation has begun, but progress is currently dependent on the database updates required for missing fields.
+
+5. **Volunteer Matching Task**
+The Volunteer Matching feature remains an open task, but its requirements are unclear. The contributor previously assigned to this task has left the project. The team plans to obtain clarification on the requirements during an upcoming scrum call before reassigning the task.
+
+6. **User Skills API Development**
+Development for the User Skills API is in progress. The database queries and logic have already been completed. The next steps involve configuring the AWS API endpoints and completing the API Gateway setup before providing the endpoint to the requesting service.
+
+### 🔷 Logic
+
+- The team agreed to focus on completing the currently open volunteer microservice tasks rather than creating new ones. Priority is to stabilize the existing APIs and move them toward testing and production deployment.
+- Since several tasks depend on external teams (such as database schema updates and frontend API expectations), development will proceed once those dependencies are resolved.
+- New contributors should first complete their development environment setup and then assist with ongoing work once tasks become available.
+
+### 🚧 Challenges Identified
+
+1. **Database Schema Mismatch**
+   The Preferences API implementation is currently blocked because the database does not contain fields required by the UI.
+
+2. **Unclear Requirements for Legacy Tasks**
+   Some older tasks such as Volunteer Matching lack proper documentation or updated requirements, making them difficult for new contributors to continue.
+
+3. **Task Ownership Gaps**
+   Several issues remain assigned to contributors who have left the project, creating uncertainty around progress and ownership.
+
+### ✅ Action Items
+
+1. Review the GitHub Kanban board and clean up issues assigned to inactive contributors.
+2. Confirm completion status of the Request–Volunteer Microservice communication issue and move it to completed if verified.
+3. Continue implementation of the Preferences API once database schema updates are available.
+4. Complete AWS configuration and deployment steps for the User Skills API.
+5. Clarify requirements for the Volunteer Matching feature during the next scrum call and reassign the task if needed.
+6. Ensure new contributors complete system setup and attend upcoming scrum calls for task alignment.
+
+</details>
+
+<details>
 <summary>February 18, 2026 @4pm PST</summary>
 
 ### Time:  
