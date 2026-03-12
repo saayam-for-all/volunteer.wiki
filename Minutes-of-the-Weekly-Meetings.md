@@ -10,6 +10,83 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+<summary>March 11, 2026 @4pm PST</summary>
+
+### Time
+4 PM - 4:37 PM PST (37 mins)
+
+### Meeting Lead
+Pallavi Khabale
+
+### Attendees
+Pallavi Khabale, Keerthi Reddy, Ramya Magani, Srinidhi Ganta, Shreenidhi Acharya, Suraj Alluri, Harshit Bhavnani, Shubham Mendapara, Nishchith Rao, Sakshi Wadaskar, Srishti Ahirwar
+
+### 📝 Meeting Summary
+
+1. **Volunteer Dashboard Support**  
+Pallavi shared that the **Admin Dashboard modules are fully completed and already in production**. However, the **Steward Dashboard still requires some additional backend support from the Volunteer Microservices team**. Pallavi is currently coordinating with the Program Managers to better understand the exact requirements. In the meantime, **Shubham Ravi volunteered to coordinate with Jeevan (PM/BA for the dashboard)** to assist with UI testing and identify any missing backend functionality that needs to be implemented.
+
+2. **Become a Volunteer Wizard Updates**  
+Pallavi confirmed after speaking with **Nikitesh** that the **Become a Volunteer wizard implementation** is progressing steadily. At the moment, **Step 1 and Step 2 are completed**, **Step 3 is currently being implemented by Ramya Magani**, and **Step 4 has not yet started but will be handled by Nikitesh**. Ramya also explained that she is working on the **Skills section APIs**, which are associated with **GitHub Issue #93 (User Skills Map Table)**. The API logic has already been implemented, and a document outlining the API structure and expectations has been shared with the frontend developers. Once the frontend team confirms the API structure, Ramya will raise a **PR** and proceed with completing the integration. Pallavi requested that Ramya notify her if the frontend team does not respond within a few days so the request can be escalated if needed.
+
+3. **Profile Availability Page**  
+Ramya confirmed that the **Availability tab backend implementation is already complete**. After discussing the requirements with Rao, it was clarified that the backend only needs to support **GET and PUT APIs** to retrieve and update availability data. Since these APIs are already implemented and working as expected, **no additional backend work is currently required for this feature**.
+
+4. **Personal Info API Status**  
+**Keerthi Reddy** provided an update on the **Personal Info API**. The API has already been deployed to **API Gateway**, and the corresponding endpoints have been shared with the frontend team for integration. A minor update requested by the frontend developers has also been implemented. Currently, the task is nearly complete, but testing is delayed because the frontend engineer responsible for validation has not responded yet. Keerthi is currently coordinating with **Rashmi**, who is temporarily assisting with the testing process.
+
+5. **Dual Database Support (US and EU Databases)**  
+The team discussed **Issue #10 related to implementing dual database support** for handling users across US and EU regions. Keerthi explained the expected workflow: when a user registers through **external authentication providers such as Google or Facebook**, the system does not initially receive the user's country information. As a result, the user is first stored in the **Virginia database (US region)**. Later, when the user fills out their **profile details and specifies their country**, the system determines whether the user belongs to the **EU region**. If the user is identified as an EU user, their data should be redirected or stored in the **EU database**. Since this change affects multiple APIs and services, Keerthi suggested dividing the work among multiple developers. **Suraj and Shubham** will begin collaborating on this task.
+
+6. **Profile Validation APIs (Issues #115 and #116)**  
+**Nishchith** explained the relationship between **Issue #115 (Profile Validation API)** and **Issue #116**, which depends on the validation logic. The Profile Validation API is responsible for verifying whether required user information—such as **first name, last name, and country**—is present in the user profile. If any of this information is missing, the system should redirect the user to complete their profile before allowing further actions. Once the validation passes, the functionality defined in **Issue #116** can proceed normally. Since the contributor originally assigned to **Issue #115** is not currently active, the team may need to reassign or collaborate to complete the implementation.
+
+7. **Sign-Out Functionality**  
+**Keerthi** confirmed that the **Sign-out functionality has already been fully implemented**. The backend API has been completed, integrated with the frontend application, and successfully tested. The only remaining step is confirming whether the feature has been deployed to production. The **PM team will follow up with Rashmi or the frontend team** to confirm the deployment status so the issue can be officially marked as **Completed**.
+
+8. **User Skills API (Issue #93)**  
+Ramya confirmed that the **User Skills API implementation is nearly complete**. She has already implemented the API logic and shared the expected API structure with the frontend team for confirmation. Once the frontend validates the structure and confirms that it aligns with their requirements, she will proceed with raising a PR and completing the integration.
+
+9. **Task Updates**  
+- Issue #81:  Request and Volunteer Microservice Communication: Harshit confirmed that this task has already been completed. The implementation was pushed earlier by Manikantha, and the corresponding pull request already exists in the repository. Harshit will add a confirmation comment referencing the PR so the issue can be formally marked as completed and moved out of the active task list.
+
+- Issue #119: AWS Access Dependency: Harshit shared that progress on this issue is currently blocked because he does not yet have the required AWS access. He has already submitted the DevSecOps request form and followed up with Ashwariya regarding the access approval. Development on this task will resume once the necessary permissions are granted.
+
+- Issue #46: Dual Database / EU Region Support: Harshit also discussed Issue #46, which relates to implementing dual database support for handling users across different regions (US and EU). He mentioned that Rao had previously explained the requirement some time ago, but it was not implemented at that time because it was not considered a priority. With the recent introduction of external authentication providers (such as Google and Facebook) and the need for region-based database handling, this requirement may now overlap with newer tasks related to user data redirection between databases. Pallavi will confirm the exact scope and relationship between these tasks during the upcoming Scrum call with Rao before the team proceeds with implementation.
+
+### 🔷 Logic
+
+The team agreed that the main focus should now be:
+1. Completing **currently active tasks**
+2. Moving features to **testing and production**  
+
+Because multiple contributors have left the organization, priority should be given to stabilizing the existing backend APIs.
+Important features to finalize include: Profile APIs, Skills APIs, Sign-out functionality, Availability APIs
+
+The team is also targeting **April 15 as a milestone** to push as many features as possible toward production readiness.
+Large architectural tasks such as **dual database support for EU users** will require collaboration across multiple developers.
+
+
+### 🚧 Challenges Identified
+
+1. Delays from External Teams: Several backend tasks are waiting on confirmation or testing from frontend developers or other teams, slowing down final deployment.
+2. Contributor Turnover: Many tasks are still assigned to contributors who are no longer active, creating gaps in ownership and task tracking.
+3.  AWS Access Issues: Harshit reported that work on **Issue #119** is blocked because AWS access has not yet been granted.
+4. API Gateway Testing Errors: Shreenidhi Acharya is facing errors when testing APIs through Postman due to authorization configuration issues with Cognito Authorizer in API Gateway. She was advised to temporarily disable the authorizer during testing.
+
+
+### ✅ Action Items
+
+1. **Jahnavi Ravi** : Coordinate with Jeevan (PM/BA) to assist with Volunteer Dashboard UI testing.
+2. **Ramya Magani** : - Finalize User Skills API implementation - Raise PR after frontend confirmation.
+3. **Keerthi Reddy** : - Complete final updates to Personal Info API. - Coordinate with Rashmi/frontend team for testing confirmation.
+4. **Suraj & Shubham** : - Begin work on dual database support (US → EU user migration logic).
+5. **Harshit** : - Follow up with DevSecOps regarding AWS access required for Issue #119.
+6. **Shreenidhi Acharya** : - Continue troubleshooting API Gateway testing issue.
+
+</details>
+
+<details>
 <summary>March 04, 2026 @4pm PST</summary>
 
 ### Time:  
