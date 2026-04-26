@@ -9,8 +9,6 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.  
 
 ---
-
-
 </details>
 <summary>April 1, 2026 @4pm PST</summary>
 
