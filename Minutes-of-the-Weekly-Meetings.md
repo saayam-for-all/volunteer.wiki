@@ -9,6 +9,69 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.  
 
 ---
+<details>
+<summary>April 08, 2026 @4 PM PST</summary>
+
+### Time:
+- 4 PM - 4:34 PM PST (34 mins)
+
+### Meeting Lead
+- Priyanka Mandolkar
+
+### Attendees:
+Priyanka Mandolkar, Shreenidhi Acharya, Ramya, Nikhil Reddy, Prashant Swaroop
+
+### 📝 Meeting Summary
+
+1. **Issue #85 – Development & Integration (Shreenidhi)**  
+Shreenidhi shared that she is facing development concerns while working on Issue #85. Integration is still pending, and Rashmi has already made some changes that need to be updated from the backend side. She is also facing a limit-related error, which is currently blocking progress.
+
+2. **Module Issue (Ramya)**  
+Ramya is currently working on the module-related issue and needs to connect with Sitij for further clarification and validation before proceeding further.
+
+3. **Issue #33 – Volunteer Availability (Nikhil Reddy)**  
+Nikhil Reddy shared that he is working on Issue #33 related to volunteer availability and is still in the process of completing the development.
+
+4. **New Joiner Setup (Prashant Swaroop)**  
+Prashant Swaroop, being a new joiner, has completed the onboarding tasks. However, he is currently facing issues with GitHub setup, which is blocking further development work.
+
+5. **Daily Demo Participation (Priyanka)**  
+Priyanka requested all team members, including both new and existing joiners, to join the daily Demo at 9:00 AM PST. This will help everyone gain a better understanding of ongoing issues, project progress, and improve collaboration across the team.
+
+### 🔷 Logic
+
+- Focus is on completing current development tasks and resolving blockers
+- Priority is given to pending integrations and issue completion
+- New joiners should complete setup and attend daily demos for better project understanding
+- Collaboration and quicker follow-up on blockers are required for smoother progress
+
+### 🚧 Challenges Identified
+
+1. **Pending Integration for Issue #85**  
+Integration work is still pending, and backend updates are required based on Rashmi’s changes.
+
+2. **Limit-Related Error**  
+Shreenidhi is facing a limit-related error which is blocking progress on Issue #85.
+
+3. **Module Validation Dependency**  
+Ramya requires clarification from Sitij before proceeding with the module issue.
+
+4. **GitHub Setup Issues**  
+Prashant is facing GitHub setup issues, delaying further contribution.
+
+5. **Need for Better Team Visibility**  
+Both new and existing joiners need better understanding of ongoing work and project flow.
+
+### ✅ Action Items
+
+1. Shreenidhi to complete Issue #85 integration and update Rashmi’s changes.
+2. Ramya to connect with Sitij and validate module issue details.
+3. Nikhil Reddy to complete Issue #33 – Volunteer Availability.
+4. Prashant Swaroop to resolve GitHub setup issues.
+5. All team members to attend the daily Demo at 9:00 AM PST.
+
+</details>
+
 </details>
 <summary>April 1, 2026 @4pm PST</summary>
 
