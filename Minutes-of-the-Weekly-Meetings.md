@@ -18,6 +18,104 @@ This page is designed to document weekly check-in updates where team members sha
 ### Meeting Lead
 - Priyanka Mandolkar
 
+### Attendees: Keerthi Reddy, Shreenidhi Acharya, Harshit Bhavnani, Sakshi Wadaskar, Priyanka Mandolkar, Anish Deshpande, Pranshu Swaroop, Nikhil Reddy (Update provided by: Nishchith Rao)
+
+
+### 📝 Meeting Summary
+
+1. **Issue #85 – Notifications (Shreenidhi)**  
+Shreenidhi shared that she is currently blocked due to no response from the frontend team (Rashmi). She plans to follow up again. Pallavi highlighted this as a priority item for upcoming demos and offered support. Gaurav Singh, a new resource, has been assigned to help. Collaboration is required, and emphasis was placed on expediting this for an end-to-end integration demo.
+
+2. **Personal Info API, Sign Out Functionality & Testing (Issues #43 & #92)**  
+Keerthi confirmed that development for both issues is complete and APIs have already been shared with the frontend after incorporating minor fixes. However, both tasks are currently blocked at the testing stage. She mentioned difficulty in understanding how to perform curl-based testing along with writing test cases and achieving ~90% code coverage. She is exploring the approach and is open to collaboration if someone has prior experience.
+
+3. **User Exist API (Issue #116)**  
+Nishchith shared that development is complete and currently in the testing phase. Based on frontend guidance, he is testing the API via AWS Lambda, validating responses, and will share results with Rashmi once completed. No further development is required at this stage.
+
+4. **Issue #119 – Deployment & Config Issue (Harshit)**  
+Harshit confirmed that development for Issue #119 is complete and changes have been pushed to the test branch. He has completed the testing code, testing phase, and deployment to the test branch. He is now currently working on AWS deployment. Earlier configuration/property binding issues were resolved locally, and he will confirm with Suraj before making any repo-level changes.
+
+5. **AWS Deployment Guidance**  
+Keerthi explained the deployment steps to Harshit:
+- Create Lambda function  
+- Deploy JAR file  
+- Configure API Gateway  
+- Share API endpoint with frontend  
+
+She also mentioned enabling versioning (SnapStart) due to application size constraints and offered to share reference materials.
+
+6. **Unit Testing & Documentation Gap**  
+Keerthi, Harshit, and Sakshi highlighted the lack of clarity on curl-based testing, writing unit test cases, and code coverage expectations. There is no reference implementation available in the repository. The team agreed to create documentation covering deployment and testing steps, and this will be discussed further in the next Scrum call.
+
+7. **Profile Preferences Work (Sakshi)**  
+Sakshi confirmed that she is currently working on the profile preferences page. Development and local testing are complete, and a PR has already been raised. However, she is blocked on writing unit test cases due to lack of clarity and missing examples in the repository.
+
+8. **Issue #4 – DB Credentials Dependency (Divya Kurien)**  
+Divya is currently working on Issue #4 along with Krutika. They require DB credentials to proceed further. Krutika has already reached out to the DB team, but they are yet to respond. The team is currently waiting for their input before proceeding.
+
+9. **Task Allocation Updates (New Joiners)**  
+- Pramila → Assigned Issue #118 (Identity Document Page)  
+- Anish → Initially assigned Issue #116 but reassigned to Issue #81, since #116 is already in testing  
+- Sai Nikhil → Setup in progress; application properties file will be shared by Keerthi  
+- Pranshu → Setup not completed yet; advised to complete onboarding first  
+
+10. **Configuration & Setup Support**  
+New joiners raised questions about missing configuration files (application properties). Keerthi agreed to share required files via private channels. It was also noted that configuration inconsistencies across branches may impact new developers during setup.
+
+### 🔷 Logic
+
+- Focus is on completing development and moving tasks to testing and deployment  
+- No new development tasks should be picked until current ones stabilize  
+
+Priority areas include:
+- API testing  
+- AWS deployment  
+- Resolving config issues  
+- Supporting frontend dependencies  
+- Resolving DB access blockers  
+
+### 🚧 Challenges Identified
+
+1. **Frontend Dependency Delays**  
+Lack of frontend responses is blocking progress on multiple tasks, especially Issue #85.
+
+2. **Testing & Unit Test Clarity**  
+There is a lack of clarity on curl-based testing, writing unit tests, and achieving required code coverage.
+
+3. **Configuration Inconsistencies**  
+Differences across test/dev branches are creating issues with property binding and local setup.
+
+4. **AWS Deployment Knowledge Gaps**  
+Some team members require better understanding of Lambda deployment, API Gateway setup, and versioning.
+
+5. **New Joiner Setup Challenges**  
+Missing configuration files and onboarding dependencies are delaying setup for new contributors.
+
+6. **DB Credentials Pending**  
+Issue #4 is currently blocked because DB credentials are still pending from the DB team.
+
+### ✅ Action Items
+
+1. Follow up with frontend team for testing responses.  
+2. Complete testing for Issues #43 and #92.  
+3. Continue Lambda testing for Issue #116.  
+4. Proceed with AWS deployment for Issue #119.  
+5. Resolve configuration issues in test/dev branches.  
+6. Create documentation for testing and deployment.  
+7. Support new joiners with setup and onboarding.  
+8. Follow up with DB team for pending DB credentials for Issue #4.
+
+</details>
+
+<details>
+<summary>April 08, 2026 @4 PM PST</summary>
+
+### Time:
+- 4 PM - 4:34 PM PST (34 mins)
+
+### Meeting Lead
+- Priyanka Mandolkar
+
 ### Attendees:
 Priyanka Mandolkar, Shreenidhi Acharya, Ramya, Nikhil Reddy, Prashant Swaroop
 
