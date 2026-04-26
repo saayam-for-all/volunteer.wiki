@@ -10,6 +10,69 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+Time
+
+4:00 PM – 4:34 PM PST (34 mins)
+
+Meeting Lead
+
+Priyanka Mandolkar
+
+Attendees
+Priyanka Mandolkar (Host)
+Shreenidhi Acharya
+Ramya
+Nikhil Reddy
+Prashant Swaroop
+📝 Meeting Summary
+Issue #85 – Development & Integration (Shreenidhi)
+
+Shreenidhi shared that she is facing some development concerns while working on Issue #85. Integration is still pending, and Rashmi has already made some changes that need to be updated from the backend side.
+
+She is also facing a limit-related error, which is currently blocking progress.
+
+Module Issue (Ramya)
+
+Ramya is currently working on the module-related issue and needs to connect with Sitij for further clarification and validation before proceeding further.
+
+Issue #33 – Volunteer Availability (Nikhil Reddy)
+
+Nikhil Reddy shared that he is working on Issue #33 related to volunteer availability and is still in the process of completing the development.
+
+New Joiner Setup (Prashant Swaroop)
+
+Prashant Swaroop, being a new joiner, has completed the onboarding tasks.
+
+He is currently facing issues with GitHub setup, which is blocking further development work.
+
+Daily Demo Participation (Priyanka)
+
+Priyanka requested all team members, including both new and existing joiners, to join the daily Demo at 9:00 AM PST.
+
+This will help everyone gain a better understanding of ongoing issues, project progress, and improve collaboration across the team.
+
+🔷 Key Focus Areas
+Complete pending development tasks
+Resolve integration blockers for Issue #85
+Finish Issue #33 development
+Support new joiner setup and onboarding
+Improve visibility of ongoing work through daily demos
+🚧 Challenges Identified
+Pending integration work for Issue #85
+Limit-related error blocking progress
+Need for validation on module issue
+GitHub setup issues for new joiner
+Better understanding needed across the team for ongoing tasks
+✅ Action Items
+Shreenidhi → Complete Issue #85 integration and update Rashmi’s changes
+Ramya → Connect with Sitij and validate module issue details
+Nikhil Reddy → Complete Issue #33 – Volunteer Availability
+Prashant Swaroop → Resolve GitHub setup issues
+All Team Members → Attend daily Demo at 9:00 AM PST 
+
+</details>
+
+</details>
 <summary>April 1, 2026 @4pm PST</summary>
 
 ### Time
