@@ -3,7 +3,7 @@ The system must track when a logged‑in user last viewed the Notifications Page
 This timestamp acts as a watermark that helps the backend determine which notifications are new for the user.
 
 Key Requirement
-* Create a new table that stores:
+* Using existing user_notification_status table that stores:
    userId
 
 * watermark timestamp (GMT) representing the last time the user saw the notifications page.
