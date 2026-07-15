@@ -14,7 +14,7 @@ Key Requirement
 
 * Backend must use the stored watermark timestamp to return new notifications.
 
-##  High-Level Architecture:
+## High-Level Architecture:
 
 
 <img width="581" height="931" alt="Notification_Lastseen_Tracking drawio" src="https://github.com/user-attachments/assets/0acd7307-70e1-427b-9bc9-17ee5889fa85" />
@@ -26,28 +26,30 @@ Key Requirement
   * Delegates processing to the service layer.
   * Returns the operation status to the client.
 
+## NotificationStatusService
+  * Processes the last-seen update request.
+  * Generates the current GMT timestamp.
+  * Determines whether to create or update the user's watermark.
+  * Handles business validation and exception handling.
+  * Returns the success status.
 
+## NotificationRepository
+  * Retrieves the watermark record by userId.
+  * Creates a new watermark record if one does not exist.
+  * Updates the existing watermark timestamp.
+  * Performs database CRUD operations.
+## Database
+  User_notification_status table
 
-## Sequence Flow
-### Last-Seen Update Flow
-User opens notifications page
+ Column          | Description
+_________________________ 
+ user_id           Unique Identifier for the user
+last_accessed_at   GMT timestamp representing when the user last viewed notifications
 
-Front-end calls /notification/last-seen
-
-Controller → Service → Repository
-
-GMT timestamp stored
-
-Boolean returned
-
-## New Notifications Fetch Flow
-Front-end polls /notification/list
-
-Backend retrieves the watermark
-
-Backend filters notifications using a watermark
-
-Returns only new notifications
+## Notification Lookup Logic
+  When retrieving notifications, the backend uses the stored watermark to identify new notifications.
+   notification.created_at > last_seen_gmt
+  Only notifications created after the stored timestamp are returned.
 
 ## Validation & Error Handling
   Validation:
@@ -64,6 +66,6 @@ Returns only new notifications
     |--------------|--------------------------|
     |     400      |   Missing userID         |
     |     400      |   Invalid userID         |
+    |  logs+500    |   Database Exception     |
     |  Any Failure | Unexpected Exception     |
  
-
