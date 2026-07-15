@@ -41,11 +41,14 @@ Key Requirement
 ## Database
   User_notification_status table
 
- Column          | Description
-_________________________ 
- user_id           Unique Identifier for the user
-last_accessed_at   GMT timestamp representing when the user last viewed notifications
-
+    |     Column        |    Description                         |
+    |--------------     |-------------------------------------   |
+    |     user_id       |   Unique Identifier for 
+                            the user                             |     
+    |  last_accessed_at |   GMT timestamp representing
+                            when the user last viewed 
+                            notifications              
+ 
 ## Notification Lookup Logic
   When retrieving notifications, the backend uses the stored watermark to identify new notifications.
    notification.created_at > last_seen_gmt
