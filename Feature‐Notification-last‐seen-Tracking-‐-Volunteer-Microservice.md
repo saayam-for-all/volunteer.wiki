@@ -17,52 +17,16 @@ Key Requirement
 ##  High-Level Architecture:
 
 
+<img width="581" height="931" alt="Notification_Lastseen_Tracking drawio" src="https://github.com/user-attachments/assets/0acd7307-70e1-427b-9bc9-17ee5889fa85" />
 
 ## Technical Components
-### NotificationController
+## NotificationController
+  * Accepts the Last-Seen API request.
+  * Validates the incoming request.
+  * Delegates processing to the service layer.
+  * Returns the operation status to the client.
 
-   Accepts POST request
 
-   Validates userId
-
-   Delegates to service
-
-   Returns NotificationStatusResponse
-
-### DTOs
-   NotificationRequest
-
-    Long userId
-
-  NotificationStatusResponse
-
-    boolean success
-
-### NotificationStatusService
-    boolean saveLastSeen(NotificationRequest request);
-
-  NotificationStatusImpl:
-
-    Generate GMT timestamp --> Save/Update Watermark record -->Validation Handling -> Handle exceptions.-->Return Boolean
-
-Notification Repository:
-    CRUD Operations ->QueryBy userId ->Update existing watermark timestamp
-
-Watermark Logic (Determining New Notifications)
-When the front-end polls:
-
-Backend retrieves last_seen_gmt for the user.
-notification.created_at > last_seen_gmt
-
-These notifications are returned as new.
-
-Backend fetches notifications where:
-
-Code
-notification.created_at > last_seen_gmt
-These notifications are returned as new.
-
-This ensures accurate unread notification counts.
 
 ## Sequence Flow
 ### Last-Seen Update Flow
