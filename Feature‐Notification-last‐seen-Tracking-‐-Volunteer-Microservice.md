@@ -1,9 +1,10 @@
  ## Requirement Summary:
 The system must track when a logged‑in user last viewed the Notifications Page.
-This timestamp acts as a watermark that helps the backend determine which notifications are new for the user.
+This timestamp serves as a watermark to help the backend determine which notifications are new to the user.
 
-Key Requirement
-* Using existing user_notification_status table that stores:
+Key Requirements
+ ## Notification Last Seen Watermark
+* Using the existing user_notification_status table that stores:
    userId
 
 * watermark timestamp (GMT) representing the last time the user saw the notifications page.
@@ -13,6 +14,62 @@ Key Requirement
 * Front-end will poll the backend API periodically.
 
 * Backend must use the stored watermark timestamp to return new notifications.
+
+## Notification Retrieval
+
+When the frontend invokes the notifications API, the backend must:
+
+* Retrieve the user's watermarkTimestamp from the user_notification_status table.
+* Compare each notification's creation timestamp with the stored watermark.
+* Classify notifications as:
+  1. New Notifications – Notifications with a creation timestamp later than the watermark.
+  2. Old Notifications – Notifications with a creation timestamp on or before the watermark.
+* Calculate the total number of new notifications.
+* Return the notifications in separate JSON collections for new and old notifications.
+
+### New Notification Count
+
+The backend must calculate and return the total number of new notifications.
+
+newNotificationCount = Count(notifications where notificationTimestamp > watermarkTimestamp)
+
+This value enables the frontend to display badges or indicators without performing additional calculations.
+###  API Response
+
+The notifications API response must include:
+
+Response Structure:
+
+newNotificationCount – Total number of new notifications.
+
+newNotifications – Array containing notifications created after the watermark.
+
+oldNotifications – Array containing notifications created on or before the watermark.
+
+{
+  "newNotificationCount": 3,
+  "newNotifications": [
+    {
+      "notificationId": 101,
+      "createdTimestamp": "2026-07-16T15:30:00Z"
+    },
+    {
+      "notificationId": 102,
+      "createdTimestamp": "2026-07-16T16:00:00Z"
+    },
+    {
+      "notificationId": 103,
+      "createdTimestamp": "2026-07-16T16:15:00Z"
+    }
+  ],
+
+  "oldNotifications": [
+    {
+      "notificationId": 95,
+      "createdTimestamp": "2026-07-15T11:20:00Z"
+    }
+  ]
+}
 
 ## High-Level Architecture:
 
