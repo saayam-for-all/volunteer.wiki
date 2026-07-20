@@ -15,17 +15,43 @@ Key Requirements
 
 * Backend must use the stored watermark timestamp to return new notifications.
 
-## Notification Retrieval
+### Technical Components:
+
+Endpoint 1: Update last-seen(POST:api/notifications/lastseen)
+Called when the user views notifications.
+
+Request: The request contains:
+userId → required ->Must be numeric and valid
+
+Response: Success:
+HTTP 200
+Message: “Last seen updated”
+
+Service
+Implements business logic → generates GMT timestamp → updates watermark.
+
+Repository
+Handles DB operations → update/fetch watermark.
+
+Error Handling
+Consistent 400/500 responses.
+
+Failure:
+HTTP 400 → missing or invalid userId
+HTTP 500 → database or unexpected error
+
+## Notification Retrieval(Get Notifications (/notifications?page=0&size=10))
 
 When the frontend invokes the notifications API, the backend must:
 
 * Retrieve the user's watermarkTimestamp from the user_notification_status table.
 * Compare each notification's creation timestamp with the stored watermark.
+* Calculate the total number of new notifications.
 * Classify notifications as:
   1. New Notifications – Notifications with a creation timestamp later than the watermark.
   2. Old Notifications – Notifications with a creation timestamp on or before the watermark.
-* Calculate the total number of new notifications.
-* Return the notifications in separate JSON collections for new and old notifications.
+* Splits the current page notifications into separate JSON collections for new and old notifications.
+* Returns the Json entities for old and new notifications.
 
 ### New Notification Count
 
@@ -70,6 +96,50 @@ oldNotifications – Array containing notifications created on or before the wat
     }
   ]
 }
+
+## Technical Components:
+
+Endpoint 2: Get new notifications(GET:/api/notifications/new
+Called periodically by the frontend.
+
+Request:
+userId, page, backend-enforced size = 10
+
+Response: Single JSON entity containing:
+✔ newNotifications
+Notifications created after the stored watermark.
+
+✔ oldNotifications
+Notifications created before or equal to the stored watermark.
+
+✔ pagination
+page
+size = 10
+totalPages
+totalItems
+
+Service:
+Service (Business Logic)
+Service Method
+getNewNotifications(userId, page, size=10)
+
+Responsibilities
+Validate userId and page
+
+Fetch stored watermark timestamp
+
+Query new notifications (created after watermark)
+
+Query old notifications (created before watermark)
+
+Apply pagination of 10 items per page
+
+Build seperate JSON response for old and new notifications
+
+Return to controller
+
+Error Handling
+400/500 responses.
 
 ## High-Level Architecture:
 
