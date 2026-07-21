@@ -31,20 +31,28 @@ TotalNewNotificationsCount}
 Second API is to return the notifications count. 
 
 -> Validate userId and page
+
 -> Query the watermark table for the userId to get the timestamp
+
 -> Query the database for the notifications sorted by createDttm DESC
 			filter and return the rows from rowStart to rowEnd
 -> Use the WaterMarkTS to categorize the old and new notifications
+
 -> Return the response as seperate JSON responses for old and new notifications.
 
 Endpoint 2: api/notifications?rowStart=0&rowEnd=10(/notifications?page=0&size=10)
 
 Logic:
+
 -> WaterMarkTS : Query the watermark table for the userId to get the timestamp
+
 -> query the database for the notifications sorted by createDttm DESC
 	filter and return the rows from rowStart to rowEnd
+
 -> Use the WaterMarkTS to categorize the old and new notifications
+
 -> totalNotificationsCount: Run the count Query for the notifications
+
 -> TotalNewNotificationsCount: number of new notifications
 
 Request - userId, rowStart, rowEnd
@@ -64,7 +72,9 @@ Response
 Endpoint 3: api/notifications/lastseen
 
 -> Watermark timestamp (GMT) representing the last time the user saw the notifications page.
+
 -> Timestamp must be stored in GMT in the user_notification_status table
+
 -> Backend must use the stored watermark timestamp and return new notifications.
 
 Called when the user views notifications.
