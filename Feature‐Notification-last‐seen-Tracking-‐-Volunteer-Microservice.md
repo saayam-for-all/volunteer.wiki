@@ -61,17 +61,23 @@ Logic:
 
 Request - userId, rowStart, rowEnd
 
-Response
+Response (return as one Json object)
 	{
-	   {
-		newNotifications: [		
-		],
-		oldNotifications: [
-			],
-		totalCount: 100
-		newNotificationsCount: 0
-			
-	}
+  "notifications": [
+    {
+      "notificationStatus": "new",
+      "notificationType": "Help",
+      "totalCount": 100,
+      "newNotificationsCount": 0
+    },
+    {
+      "notificationStatus": "old",
+      "notificationType": "Volunteer Match",
+      "totalCount": 100,
+      "newNotificationsCount": 0
+    }
+  ]
+}
 
 ### Endpoint 3: POST api/notifications/lastseen
 
