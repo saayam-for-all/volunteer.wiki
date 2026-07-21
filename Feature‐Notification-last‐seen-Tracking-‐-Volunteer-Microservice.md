@@ -40,7 +40,7 @@ Second API is to return the notifications count.
 
 -> Return the response as seperate JSON responses for old and new notifications.
 
-### Endpoint 2: api/notifications?rowStart=0&rowEnd=10(/notifications?page=0&size=10)
+### Endpoint 2: api/notifications?rowStart=0&rowEnd=10
 
 Logic:
 
