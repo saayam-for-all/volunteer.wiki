@@ -99,8 +99,73 @@ HTTP 500 → database or unexpected error
 
 ## High-Level Architecture:
 
-[Notifications.drawio](https://github.com/user-attachments/files/30241382/Notifications.drawio)
+START                                                                                  
+  |
+User logs into the application
+  |
+User lands on Home Page
+  |
+Home Page displays Notification Bell Icon
+  |
+User clicks the Notification Bell Icon
+  |
+Backend receives request: POST /api/notifications/lastseen
+  |
+Validate userId
+  |
+Determine current timestamp (GMT)
+ |
+Save/Update watermark timestamp in user_notification_status table
+  |
+Return success = true
+  |
+END
 
+
+START
+  |
+User clicks Notification Bell Icon
+  |
+Frontend calls:
+GET /api/notifications?userId=12345&rowStart=0&rowEnd=10
+  |
+Validate:
+  - userId
+  - rowStart
+  - rowEnd
+If invalid → return HTTP 400
+  |
+Fetch WaterMarkTS from user_notification_status table
+  |
+Query notifications table:
+  SELECT * FROM notifications
+  WHERE userId = ?
+  ORDER BY createDttm DESC
+  LIMIT rowStart, rowEnd
+  |
+Split results:
+  newNotifications = createDttm > WaterMarkTS
+  oldNotifications = createDttm <= WaterMarkTS
+  |
+Run totalCount query:
+  SELECT COUNT(*) FROM notifications WHERE userId = ?
+  |
+Run newNotificationsCount query:
+  SELECT COUNT(*) FROM notifications
+  WHERE userId = ?
+  AND createDttm > WaterMarkTS
+  |
+Prepare JSON response:
+{
+  newNotifications: [...],
+  oldNotifications: [...],
+  totalCount: X,
+  newNotificationsCount: Y
+}
+  |
+Return HTTP 200 with JSON
+  |
+END
 ## Validation & Error Handling
   Validation:
 
