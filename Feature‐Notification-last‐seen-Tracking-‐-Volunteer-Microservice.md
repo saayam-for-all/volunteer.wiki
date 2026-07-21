@@ -2,6 +2,10 @@
 1. The system must track when a logged‑in user last viewed the Notifications Page. This timestamp serves as a watermark to help the backend determine which notifications are new to the user.
 2. Calculate the total number of new notifications. Split the current page notifications into separate JSON collections for new and old notifications.
 
+## High-Level Architecture:
+
+<img width="1072" height="552" alt="Saayam-Volunteer-NotificationService" src="https://github.com/user-attachments/assets/55c587a2-5d2d-491f-8d09-65ad03e857cb" />
+
 ## Key Requirements:
 Implement this into three different API's.
 * API to return the count. This will display the red badge on the bell icon.
@@ -24,7 +28,7 @@ Return the new notification count in the response.
 
 Request: UserId
 
-Response
+Response :
 {totalNotificationsCount
 TotalNewNotificationsCount}
 
@@ -96,11 +100,6 @@ Consistent 400/500 responses.
 Failure:
 HTTP 400 → missing or invalid userId
 HTTP 500 → database or unexpected error
-
-## High-Level Architecture:
-
-<img width="1072" height="552" alt="Saayam-Volunteer-NotificationService" src="https://github.com/user-attachments/assets/55c587a2-5d2d-491f-8d09-65ad03e857cb" />
-
 
 ## Validation & Error Handling
   Validation:
