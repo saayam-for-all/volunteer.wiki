@@ -16,7 +16,7 @@ The first API is to return the notification count.
 -> newNotificationCount = Count(notifications where notificationTimestamp > watermarkTimestamp)
 -> Returns the notification count in the response.
 
-### Endpoint 1: api/notifications?userId=12345
+### Endpoint 1: GET api/notifications?userId=12345
 
 Sends userID in request
 Query the watermark table using the logic to get the new notification count.
@@ -40,7 +40,7 @@ Second API is to return the notifications count & new and old notifications .
 
 -> Return the response as seperate JSON responses for old and new notifications.
 
-### Endpoint 2: api/notifications?userId=12345&rowStart=0&rowEnd=10
+### Endpoint 2: GET api/notifications?userId=12345&rowStart=0&rowEnd=10
 
 Logic:
 
@@ -69,7 +69,7 @@ Response
 			
 	}
 
-### Endpoint 3: api/notifications/lastseen
+### Endpoint 3: POST api/notifications/lastseen
 
 -> Watermark timestamp (GMT) representing the last time the user saw the notifications page.
 
