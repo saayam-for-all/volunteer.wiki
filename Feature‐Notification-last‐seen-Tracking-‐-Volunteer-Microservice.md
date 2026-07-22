@@ -4,10 +4,10 @@
 
 ## High-Level Architecture:
 
-<img width="1072" height="552" alt="Saayam-Volunteer-NotificationService" src="https://github.com/user-attachments/assets/55c587a2-5d2d-491f-8d09-65ad03e857cb" />
+<img width="1072" height="552" alt="Saayam-Volunteer-NotificationService" src="https://github.com/user-attachments/assets/58d60757-076e-4278-a675-d5ad78bee83c" />
 
 ## Key Requirements:
-Implement this into three different API's.
+Implement this into three different APIs.
 * API to return the count. This will display the red badge on the bell icon.
 * API to return the notifications and display them on the pagination request
 * API to Watermark the Timestamp.
