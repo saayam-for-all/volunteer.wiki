@@ -10,6 +10,42 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 <details>
+
+**July 22, 2026, 4:00 PM PST**
+**Meeting Lead** :- Kaushika
+
+**Attendees** :- Kaushika Naik, Bhumi Kakade, Laxmi Hatte, Sameer Nagar, Sakshi Wadaskar, Pranshu Swaroop, Renuka Challa
+
+**Agenda**
+* Review progress on current tasks
+* Discuss AWS deployment and API development
+* Review BA team coordination
+* Discuss blockers and support needed
+* Plan next steps for active issues
+
+**Key Discussion Points**
+* Lambda deployment is completed and waiting for frontend testing.
+* Three APIs have been developed and tested locally, and the design document is being updated.
+* One team member is waiting for configuration files and AWS access to continue development.
+* BA team requested regular updates and ETAs for active issues to improve tracking.
+* Active volunteer contact details will be shared with the BA team for better communication.
+* Team members were advised to use the backend Slack and WhatsApp groups for support and coordination.
+
+**Decisions**
+* Frontend team will test the Lambda deployment.
+* Missing AWS access and configuration files will be followed up.
+* Developers should contact the appropriate team members whenever they face blockers.
+* Communication between BA and backend teams will be improved.
+
+**Next Steps**
+* Complete frontend testing for the deployed Lambda.
+* Raise the pull request for completed APIs.
+* Provide AWS access and required configuration files.
+* Share active team member details with the BA team.
+* Help developers resolve API-related questions.
+* Continue updating the issue tracker and project status.
+
+
 <summary>April 22, 2026 @4 PM PST</summary>
 
 ### Time:
