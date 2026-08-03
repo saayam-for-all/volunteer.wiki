@@ -8,6 +8,31 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.  
 
+**July 29, 2026, 4:00 PM PST**
+**Meeting Lead** :- Bhumi Kakade
+
+**Attendees** :- Bhumi Kakade, Laxmi Hatte, Sakshi Wadaskar, Pranshu Swaroop
+
+**Agenda**
+* Review progress on active volunteer microservice tasks
+* Discuss backend repository access and API development
+* Review pull request and deployment status
+* Identify blockers and required support
+* Plan next steps for ongoing issues
+
+**Key Discussion Points**
+* A backend developer requested guidance on the correct repository, API requirements, and pull request process for the Steward Dashboard task.
+* Backend team contacts will be shared to help resolve repository and development-related questions.
+* A pull request for Issue 74 has been submitted and is awaiting review and approval.
+* Clarification was provided on the PR review process and the next steps after approval.
+* The Profile Preference feature has been successfully deployed to AWS and is pending final testing before closure.
+
+**Next Steps**
+* Share backend team contacts and provide repository guidance.
+* Follow up on the pending PR review for Issue 74.
+* Complete testing of the Profile Preference feature and close the issue once validated.
+* Continue tracking active issues and resolve technical blockers through the backend team.
+
 
 **July 22, 2026, 4:00 PM PST**
 **Meeting Lead** :- Kaushika
