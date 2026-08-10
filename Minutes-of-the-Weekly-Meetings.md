@@ -8,6 +8,27 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.  
 
+**August 5, 2026, 4:00 PM PST**
+**Meeting Lead** :- Bhumi Kakade
+
+**Attendees** :- Bhumi Kakade, Laxmi Hatte, Sakshi Wadaskar, Pranshu Swaroop, Shivani Chouksey, Dhara Deshpande, Karthik Pippalla
+
+**Agenda**
+* Review progress on current issues
+* Discuss completed and pending work
+* Identify next steps for active issues
+
+**Key Discussion Points**
+* Steward Dashboard development and setup are completed; API testing is still pending.
+* Profile Preference work has been deployed to Lambda and is pending changes based on testing feedback.
+* New team members are waiting to be assigned issues.
+* Team members were asked to follow up on pending PRs, access, and issue assignments.
+
+**Next Steps**
+* Complete API testing for the Steward Dashboard.
+* Continue work on Issue 118.
+* Make the required changes for the Profile Preference issue and redeploy.
+
 **July 29, 2026, 4:00 PM PST**
 **Meeting Lead** :- Bhumi Kakade
 
