@@ -8,6 +8,26 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.  
 
+**August 12, 2026, 4:00 PM PST **
+**Meeting Lead :- Bhumi Kakade
+
+Attendees :- Bhumi Kakade, Laxmi Hatte, Sakshi Wadaskar, Pranshu Swaroop, Shivani Chouksey, Sameer Nagar
+
+**Agenda**
+* Review progress on current tasks
+* Discuss pending testing and deadlines
+* Check new task assignments
+* Review PM tracking and reporting
+
+**Key Discussion Points**
+* Local testing is still in progress and will be completed before handing over for further testing.
+* Sameer has completed Issue 64 and is waiting for a new issue to work on.
+* Team members discussed assigning new issues based on available tasks.
+
+**Next Steps**
+* Complete remaining testing.
+* Finish frontend verification for the deployed changes.
+* Assign a new issue to volunteers.
 
 
 **August 5, 2026, 4:00 PM PST**
