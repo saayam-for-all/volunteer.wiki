@@ -8,6 +8,32 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 4:00 PM PST our Volunteer Microservices meeting is scheduled.  
 
+**September 2, 2026, 4:00 PM PST
+
+**Meeting Lead :- Bhumi Kakade
+
+Attendees :- Bhumi Kakade, Laxmi Hatte, Sakshi Wadaskar, Shivani Chouksey, Pranshu Swaroop
+
+**Agenda**
+* Review progress on current issues
+* Check PR and testing status
+* Discuss pending issue assignments
+* Review team updates and attendance
+
+**Key Discussion Points**
+* PR has been raised and there are no conflicts; waiting for review and approval.
+* Issue 74 bugs were fixed and additional unit testing is in progress.
+* Issue 74 PR is planned to be raised to the dev branch soon.
+* Issue 118 – Upload Identity Document is in progress, with work being done on the upload process.
+* Changes suggested by Rashmi have been redeployed and are waiting for testing.
+
+**Next Steps**
+* Complete testing for Issue 74.
+* Raise the PR for Issue 74 to the dev branch.
+* Continue work on Issue 118.
+* Complete testing of the redeployed changes.
+* Create and assign the new test case issue.
+
 **August 26, 2026, 4:00 PM PST**
 
 **Meeting Lead :- Bhumi Kakade
