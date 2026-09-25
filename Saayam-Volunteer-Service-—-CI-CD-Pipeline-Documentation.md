@@ -21,8 +21,8 @@ Purpose & Quality Gate: Strict quality gates (90% coverage), SonarQube SAST anal
 Artifact Output: Semantic.jar	
 Deployment Target: S3 /code/dev/volunteer/ or /code/prod/volunteer/
 
-Detailed Workflow Breakdowns:
-A. Test Pipeline (test-pipeline.yml)
+# Detailed Workflow Breakdowns:
+## Test Pipeline (test-pipeline.yml)
 Trigger: Pushes or Pull Requests targeting the test branch (plus manual workflow dispatch).
 
 Execution Flow:
@@ -32,7 +32,7 @@ Execution Flow:
 4. AWS S3 Archival: Uploads the unique .jar archive to your private bucket under code/test/volunteer/.
 5. UI Validation: Prepares Playwright for automated frontend validation against the staging site.
 
-B. Dev & Main Pipeline (volunteer-ci-cd-yml)
+## Dev & Main Pipeline (volunteer-ci-cd-yml)
 Trigger: Pushes or Pull Requests targeting dev or main.
 
 Execution Flow:
@@ -50,7 +50,7 @@ Execution Flow:
 
 5. UI Validation: Runs automated validation routines against the respective target environment (dev-saayam.netlify.app or help-for-everyone.org).
 
-C. Security & Best Practices Built-In
+## Security & Best Practices Built-In
 1. Zero Cross-Environment Pollution: Separate artifact namespaces (test-build-artifact vs. dev-build-artifact) and S3 subdirectories ensure environments never overwrite one another.
 
 2. Traceable Artifacts: Timestamped and commit-hashed filenames ensure complete historical tracking in S3, making rollbacks instant and reliable.
