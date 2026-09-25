@@ -27,9 +27,13 @@ Trigger: Pushes or Pull Requests targeting the test branch (plus manual workflow
 
 Execution Flow:
 1. Build & Test: Checks out code, configures Java 17, builds the package, and runs unit tests.
+
 2. Coverage Reporting: Executes JaCoCo to generate coverage metrics, printing a clear performance summary to the console log without failing the build if thresholds aren't met.
+
 3. Semantic Versioning: Automatically extracts the project version from pom.xml, appending the Git short-SHA and UTC timestamp to name the .jar uniquely (e.g., volunteer-app-0.0.1-test-20260925-1300-a1b2c3d.jar).
+
 4. AWS S3 Archival: Uploads the unique .jar archive to your private bucket under code/test/volunteer/.
+
 5. UI Validation: Prepares Playwright for automated frontend validation against the staging site.
 
 ## Dev & Main Pipeline (volunteer-ci-cd-yml)
