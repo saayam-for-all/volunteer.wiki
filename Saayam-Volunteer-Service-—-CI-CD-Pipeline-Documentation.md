@@ -1,9 +1,9 @@
-Saayam Volunteer Service — CI/CD Pipeline Documentation
+# Saayam Volunteer Service — CI/CD Pipeline Documentation
 
-Overview:
+# Overview:
 The Saayam Volunteer Service utilizes a robust, enterprise-grade GitHub Actions CI/CD architecture designed to balance developer velocity with strict quality governance. The pipeline is split into dedicated workflows for Test and Dev/Main environments, ensuring automated builds, rigorous code coverage checks, security scanning, semantic artifact versioning, and automated deployments to AWS S3.
 
-Architecture Summary:
+# Architecture Summary:
 
 ## test-pipeline.yml
 
