@@ -7,19 +7,19 @@ The Saayam Volunteer Service utilizes a robust, enterprise-grade GitHub Actions 
 
 ## test-pipeline.yml
 
-Workflow File: test-pipeline.yml
-Target Branches: test	
-Purpose & Quality Gate: Rapid feedback, unit tests, coverage reporting (informational/relaxed).	
-Artifact Output: Semantic.jar	
-Deployment Target: S3 /code/test/volunteer/
+- Workflow File: test-pipeline.yml
+- Target Branches: test	
+- Purpose & Quality Gate: Rapid feedback, unit tests, coverage reporting (informational/relaxed).	
+- Artifact Output: Semantic.jar	
+- Deployment Target: S3 /code/test/volunteer/
 
 ## volunteer-ci-cd-yml
 
-Workflow File: volunteer-ci-cd-yml
-Target Branches: dev, main, pull_request
-Purpose & Quality Gate: Strict quality gates (90% coverage), SonarQube SAST analysis, semantic packaging.	
-Artifact Output: Semantic.jar	
-Deployment Target: S3 /code/dev/volunteer/ or /code/prod/volunteer/
+- Workflow File: volunteer-ci-cd-yml
+- Target Branches: dev, main, pull_request
+- Purpose & Quality Gate: Strict quality gates (90% coverage), SonarQube SAST analysis, semantic packaging.	
+- Artifact Output: Semantic.jar	
+- Deployment Target: S3 /code/dev/volunteer/ or /code/prod/volunteer/
 
 # Detailed Workflow Breakdowns:
 ## Test Pipeline (test-pipeline.yml)
