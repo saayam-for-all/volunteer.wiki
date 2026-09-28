@@ -1,3 +1,30 @@
+##September 23, 2026 - 4PM PST
+
+## Meeting Lead: Bhumi Kakade
+
+**Attendees : Bhumi Kakade, Sakshi Wadaskar, Rayaan, Lakshmi Hatte
+
+**Agenda**
+* Review progress on current issues
+* Discuss testing and pending updates
+* Review new issue assignments
+* Discuss timesheet and task follow-ups
+
+**Key Discussion Points**
+* Sakshi is waiting for Rashmi to test the API and provide feedback.
+* Sakshi is currently blocked on the API update and can pick another issue if available.
+* Lakshmi is working on Issue 189 and is currently completing the testing portion.
+* Issue 74 is pending developer review.
+* Rayaan reviewed Issue 64 and went through the existing code.
+* Timesheet submission was discussed, and members were reminded not to miss submissions.
+
+**Next Steps**
+* Follow up with Rashmi on API testing.
+* Complete testing for Issue 189.
+* Get developer review for Issue 74.
+* Attend Rao’s Friday meeting and clarify Issue 64 requirements.
+* Ensure timesheets are submitted regularly.
+
 ## September 16, 2026
 
 ### Meeting Lead
