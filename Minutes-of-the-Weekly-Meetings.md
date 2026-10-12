@@ -2,7 +2,7 @@ October 7th 2026 @4PM PST
 
 **Meeting Lead** :- Kalpana Santhanam
 
-*Attendees** :- Bhumi Kakade, Lakshmi Hatte, Likhita Satvik, Akshaj Kurra
+**Attendees** :- Bhumi Kakade, Lakshmi Hatte, Likhita Satvik, Akshaj Kurra
 
 **Agenda**
 * Review progress on current issues
