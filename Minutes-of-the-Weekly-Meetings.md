@@ -1,16 +1,16 @@
 October 7th 2026 @4PM PST
 
-**Meeting Lead :- Kalpana Santhanam
+*Meeting Lead :- Kalpana Santhanam
 
-**Attendees :- Bhumi Kakade, Lakshmi Hatte, Likhita Satvik, Akshaj Kurra
+*Attendees :- Bhumi Kakade, Lakshmi Hatte, Likhita Satvik, Akshaj Kurra
 
-**Agenda
+*Agenda
 * Review progress on current issues
 * Discuss new task assignments
 * Check pending PRs and code reviews
 * Review developer onboarding and task tracking
 
-**Key Discussion Points
+*Key Discussion Points
 * Satvik completed the beginner task and is ready for a new assignment.
 * Lakshmi is working on Issue 189 and plans to raise a PR soon.
 * Coding for Issue 118 is completed, and the PR has been raised.
@@ -20,13 +20,13 @@ October 7th 2026 @4PM PST
 * Completed work needs to be reviewed and validated.
 * Developer assignments and task status need to be tracked regularly.
 
-**Decisions
+*Decisions
 * New tasks will be assigned after developers complete the beginner task and setup.
 * Pending tasks will be created and assigned based on the shared Excel sheet.
 * Completed work will be reviewed and validated before closure.
 * Teams will coordinate on task assignments and integration dependencies.
 
-**Next Steps
+*Next Steps
 * Raise the PR for Issue 189.
 * Follow up on clarifications for Issue 198.
 * Coordinate frontend and backend work for Issue 85.
