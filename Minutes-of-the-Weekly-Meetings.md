@@ -1,3 +1,39 @@
+October 14th 2026 @4PM PST
+
+**Meeting Lead** :- Kalpana Santhanam
+
+**Attendees** :- Bhumi Kakade, Hari Chandana Kasula, Likhita Satvik, Sakshi Wadaskar, Shivani Chouksey
+
+**Agenda**
+* Review progress on current issues
+* Discuss testing and deployment
+* Review new task assignments
+* Discuss pending blockers and integration support
+
+**Key Discussion Points**
+* Chandana recently joined the backend team and is setting up her local environment.
+* Satvik is working on Issue 43 – Personal Info API and needs to check Lambda deployment and integration testing.
+* Sakshi is investigating Issue 165 – Profile Photo Upload because the upload error is still occurring.
+* Profile Preferences API deployment and code merging are pending.
+* Frontend support is needed for integration testing.
+* Pending backend API tasks need to be reviewed before creating or assigning new issues.
+* AWS access is required to verify the Lambda function.
+
+**Decisions**
+* Developers should complete testing before moving tasks forward.
+* Code must be reviewed before merging into the dev branch.
+* Team members should contact the relevant leads for integration and access support.
+* New tasks will be assigned after current priorities are reviewed.
+
+**Next Steps**
+* Complete testing and Lambda verification for Issue 43.
+* Investigate and fix the upload issue in Issue 165.
+* Follow up on Profile Preferences deployment and code merging
+* Coordinate with the frontend team for integration testing.
+* Follow up on AWS access and pending API task details.
+
+
+
 October 7th 2026 @4PM PST
 
 **Meeting Lead** :- Kalpana Santhanam
