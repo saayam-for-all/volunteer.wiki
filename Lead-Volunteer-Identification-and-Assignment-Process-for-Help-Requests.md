@@ -75,3 +75,25 @@ R1 < Volunteer Distance <= R2
 This creates a search ring around the affected area.
 ## Service Ownership
 This location-based search is handled by the Spatial Microservice.
+
+# 4. Request Type Evaluation
+## Remote Requests
+For requests marked as Remote:
+   * Geographic location is not relevant.
+   * Volunteers can be located anywhere in the world.
+### Service Used
+Volunteer Microservice
+Responsibilities:
+   * Category matching
+   * Volunteer filtering
+   * Candidate retrieval
+## In-Person Requests
+For requests marked as In Person:
+   * Geographic proximity is required.
+   * Location-based searching must be performed.
+### Service Used
+Spatial Microservice
+Responsibilities:
+   * Volunteer geospatial search
+   * Radius calculations
+   * Distance-based filtering
