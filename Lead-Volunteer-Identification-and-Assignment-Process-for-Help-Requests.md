@@ -3,7 +3,7 @@ This document describes the workflow used to identify, assign, and notify Lead V
 
 # High-Level Workflow Summary
 
-<img width="712" height="1602" alt="lead-volunteer-flow-small" src="https://github.com/user-attachments/assets/b08aee32-193b-449b-9633-3a42b8aa109d" />
+<img width="430" alt="lead-volunteer-flow-small" src="https://github.com/user-attachments/assets/b08aee32-193b-449b-9633-3a42b8aa109d" />
 
 The process supports multiple scenarios, including:
 * Creator-designated Lead Volunteers
