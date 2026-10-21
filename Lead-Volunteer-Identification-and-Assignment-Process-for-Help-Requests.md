@@ -20,17 +20,10 @@ During Help Request creation, a volunteer user may indicate that they are willin
 
 The "Can you be the Lead Volunteer?" field is displayed differently based on the user's role:
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-User Type | Available Options
--- | --
-Volunteer | Yes / No
-Non-Volunteer | No Only
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| User Type | Available Options |
+|---|---|
+| Volunteer | Yes / No |
+| Non-Volunteer | No only |
 
 ## Processing Logic
 
