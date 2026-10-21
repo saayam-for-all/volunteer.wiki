@@ -10,55 +10,64 @@ The process supports multiple scenarios, including:
 * Beneficiary profile-based filtering
 * Lead Volunteer notification
 
+# 1. Creator-Assigned Lead Volunteer
+During Help Request creation, a volunteer user may indicate that they are willing to serve as the Lead Volunteer for the request.
+## UI Behavior
+The "Can you be the Lead Volunteer?" field is displayed differently based on the user's role:
+
 <html>
 <body>
-<!--StartFragment--><html contenteditable="false"><head><style>
-a {
-    text-decoration: none;
-    color: #464feb;
-}
-tr th, tr td {
-    border: 1px solid #e6e6e6;
-}
-tr th {
-    background-color: #f5f5f5;
-}
-</style></head><tbody contenteditable="false"><tr><td style="vertical-align:top"><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><h2>1. Creator-Assigned Lead Volunteer</h2>
-<div class="paragraph-in-scc-markdown-text ___1ngh792 ftgm304 f1iaxwol">During Help Request creation, a volunteer user may indicate that they are willing to serve as the Lead Volunteer for the request.</div>
-<h3>UI Behavior</h3>
-<div class="paragraph-in-scc-markdown-text ___1ngh792 ftgm304 f1iaxwol">The <strong>"Can you be the Lead Volunteer?"</strong> field is displayed differently based on the user's role:</div>
-<div class="___5wvz9a0 ftgm304 f1oy3dpc fm6nont f48hbct" role="presentation" data-stable-ignore="true" tabindex="0" data-tabster="{&quot;restorer&quot;:{&quot;type&quot;:1}}" aria-expanded="false">
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="___1dmoc29 f10pi13n ftgm304 f1enuhaj fdclmfp f1nbblvp fat0sn4 f1ov4xf1 fekwl8i f1lmfglv f1oz7aqm f1abmfm4 f1w619qj f16h0jq8">
+<!--StartFragment--><html><head></head><body>
 User Type | Available Options
 -- | --
 Volunteer | Yes / No
 Non-Volunteer | No Only
 
-</div></div>
-<h3>Processing Logic</h3>
-<div class="paragraph-in-scc-markdown-text ___1ngh792 ftgm304 f1iaxwol">If the creator selects <strong>Yes</strong>:</div>
-<ol>
-<li class="___ccc16d0 fje8fi8 f1ng9h0j f1bwykku f18jd3zf">The creator is automatically assigned as the Lead Volunteer.</li>
-<li class="___ccc16d0 fje8fi8 f1ng9h0j f1bwykku f18jd3zf">No volunteer search is performed.</li>
-<li class="___ccc16d0 fje8fi8 f1ng9h0j f1bwykku f18jd3zf">No notification workflow is initiated for lead volunteer discovery.</li>
-</ol>
-<div class="paragraph-in-scc-markdown-text ___1ngh792 ftgm304 f1iaxwol">This represents the shortest execution path in the process.</div>
-</div></td></tr><tr></tr></tbody></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
+
+## Processing Logic
+If the creator selects Yes:
+    1. The creator is automatically assigned as the Lead Volunteer.
+    2. No volunteer search is performed.
+    3. No notification workflow is initiated for lead volunteer discovery.
+This represents the shortest execution path in the process.
+
+# 2. Automatic Lead Volunteer Discovery
+If a Lead Volunteer is not provided by the creator, the system must identify potential Lead Volunteers through the volunteer matching process.
+The workflow begins by evaluating the request type and request characteristics.
+
+# 3. Natural Calamity Validation
+Certain help requests may be associated with natural calamities such as:
+* Floods
+* Hurricanes
+* Tornadoes
+* Earthquakes
+* Wildfires
+* Severe storms
+Because such requests can potentially be used for spam or misinformation, an additional validation step is performed.
+## Validation Process
+1. The request is submitted.
+2. The system invokes the Generative AI validation service.
+3. The AI service cross-checks publicly available information and recent events.
+4. The system verifies whether the reported calamity is likely legitimate.
+## Successful Validation
+If the event is confirmed:
+The system determines disaster-specific radius values:
+* R1 - Exclusion Radius
+* R2 - Candidate Search Radius
+## Radius Definitions
+### R1 - Exclusion Radius
+Volunteers located within R1 are excluded from consideration.
+Reason:
+These volunteers may themselves be impacted by the calamity and should not be burdened with additional responsibilities.
+### R2 - Search Radius
+The outer radius used to identify potential volunteers.
+### Search Area
+Eligible volunteers are identified within:
+R1 < Volunteer Distance <= R2
+
+This creates a search ring around the affected area.
+## Service Ownership
+This location-based search is handled by the Spatial Microservice.
