@@ -13,6 +13,7 @@ The process supports multiple scenarios, including:
 # 1. Creator-Assigned Lead Volunteer
 During Help Request creation, a volunteer user may indicate that they are willing to serve as the Lead Volunteer for the request.
 ## UI Behavior
+
 The "Can you be the Lead Volunteer?" field is displayed differently based on the user's role:
 
 <html>
@@ -28,10 +29,13 @@ Non-Volunteer | No Only
 </html>
 
 ## Processing Logic
+
 If the creator selects Yes:
+
     1. The creator is automatically assigned as the Lead Volunteer.
     2. No volunteer search is performed.
     3. No notification workflow is initiated for lead volunteer discovery.
+
 This represents the shortest execution path in the process.
 
 # 2. Automatic Lead Volunteer Discovery
