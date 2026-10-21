@@ -107,11 +107,13 @@ Request Category:
 If no volunteers are found, the system progressively broadens the search by moving up the category hierarchy.
 Example:  1.2.3.4
 
+```
 Fallback sequence:
 1.2.3.4
 1.2.3
 1.2
 1
+```
 
 At each step the last hierarchy level is removed and the search is retried.
 This approach increases the likelihood of finding volunteers with relevant skills while still maintaining category relevance.
