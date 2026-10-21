@@ -3,53 +3,8 @@ This document describes the workflow used to identify, assign, and notify Lead V
 
 # High-Level Workflow Summary
 
-```mermaid
-flowchart TD
+<img width="1568" height="2794" alt="lead-volunteer-flow" src="https://github.com/user-attachments/assets/83093a1c-d234-410b-b838-3cf91511e278" />
 
-    A[Help Request Created]
-
-    A --> B{Creator can be<br/>Lead Volunteer?}
-
-    B -->|Yes| C[Assign Creator as Lead Volunteer]
-    C --> Z[End]
-
-    B -->|No| D[Start Lead Volunteer Discovery Process]
-
-    D --> E{Natural Calamity?}
-
-    E -->|Yes| F[Validate Event using Generative AI Service]
-    F --> G[Determine R1 and R2 Radius Values]
-    G --> H[Perform Location-Based Search via Spatial Microservice]
-
-    E -->|No| I{Request Type}
-
-    I -->|Remote| J[Search Volunteers using Volunteer Microservice]
-    I -->|In Person| H
-
-    H --> K[Find Volunteers by Help Category]
-    J --> K
-
-    K --> L{Exact Category Match Found?}
-
-    L -->|Yes| M[Matching Volunteers Identified]
-
-    L -->|No| N[Perform Hierarchical Category Matching]
-    N --> O[Remove Last Category Level]
-    O --> P[Search Again]
-    P --> M
-
-    M --> Q[Filter by Language Preference]
-
-    Q --> R[Filter by Gender Preference]
-
-    R --> S[Filter by Age Criteria]
-
-    S --> T[Generate Final Candidate List]
-
-    T --> U[Send Notifications to Potential Lead Volunteers]
-
-    U --> Z[End]
-```
 
 The process supports multiple scenarios, including:
 * Creator-designated Lead Volunteers
