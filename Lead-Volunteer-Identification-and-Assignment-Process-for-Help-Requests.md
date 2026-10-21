@@ -1,6 +1,45 @@
 # Overview
 This document describes the workflow used to identify, assign, and notify Lead Volunteers for newly created Help Requests.
 
+# High-Level Workflow Summary
+Help Request Created
+        |
+        v
+Creator Can Be Lead Volunteer?
+        |
+   +----+----+
+   |         |
+  Yes        No
+   |         |
+Assign      Validate Natural Calamity (if applicable)
+Creator     |
+as Lead     v
+Volunteer   Determine Request Type
+                |
+        +-------+--------+
+        |                |
+      Remote         In Person
+        |                |
+Volunteer MS      Spatial MS
+        |                |
+        +-------+--------+
+                |
+        Category Matching
+                |
+      Exact Match Search
+                |
+          No Match?
+                |
+               Yes
+                |
+      Hierarchical Fallback
+                |
+      Beneficiary Filtering
+    (Language → Gender → Age)
+                |
+     Candidate Lead Volunteers
+                |
+         Send Notifications
 The process supports multiple scenarios, including:
 * Creator-designated Lead Volunteers
 * Automatic Lead Volunteer discovery
@@ -97,3 +136,58 @@ Responsibilities:
    * Volunteer geospatial search
    * Radius calculations
    * Distance-based filtering
+
+# 5. Help Category Matching
+After candidate volunteers are identified, the system performs category matching.
+## Exact Match First
+The system first searches for volunteers whose registered help categories exactly match the Help Request category.
+Example:  
+Request Category:
+1.2.3.4
+
+## Hierarchical Fallback Matching
+If no volunteers are found, the system progressively broadens the search by moving up the category hierarchy.
+Example:  1.2.3.4
+
+Fallback sequence:
+1.2.3.4
+1.2.3
+1.2
+1
+
+At each step the last hierarchy level is removed and the search is retried.
+This approach increases the likelihood of finding volunteers with relevant skills while still maintaining category relevance.
+
+# 6. Beneficiary Profile Filtering
+Once category-matched volunteers are identified, the candidate list is refined using beneficiary preferences and profile attributes.
+The filtering is applied in the following order.
+## 1. Language Preference
+Priority is given to volunteers who can communicate in the beneficiary's preferred language.
+Examples:
+  * English
+  * Spanish
+  * Hindi
+  * Telugu
+  * Arabic
+## 2. Gender Preference
+Where applicable, the system considers beneficiary gender preferences and volunteer gender information.
+## 3. Age Preference
+The system evaluates age-related criteria and volunteer suitability based on beneficiary requirements.
+
+# 7. Candidate Lead Volunteer List
+After all matching and filtering stages are completed, the system produces a list of qualified candidates.
+The resulting list represents the most suitable potential Lead Volunteers for the Help Request.
+Each candidate satisfies:
+  * Location requirements (when applicable)
+  * Category requirements
+  * Beneficiary preference requirements
+  * Request-specific constraints
+
+# 8. Notification Process
+The final list of qualified Lead Volunteer candidates is sent to the notification service.
+The notification service sends alerts through the configured communication channels, which may include:
+  * Mobile push notifications
+  * SMS
+  * Email
+  * In-app notifications
+Volunteers may then review the request and respond accordingly.
