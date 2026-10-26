@@ -1,3 +1,38 @@
+October 21st 2026 @4PM PST
+
+**Meeting Lead** :- Kalpana Santhanam
+
+**Attendees** :- Bhumi Kakade, Hari Chandana Kasula, Likhita Satvik, Shivani Chouksey, Laxmi Hatte
+
+**Agenda**
+* Review progress on current issues
+* Discuss pending testing and integration
+* Review team attendance and task tracking
+* Discuss new task assignments and blockers
+
+**Key Discussion Points**
+* Chandana is working on Issue 22 – Request Details for Organization Staff. Unit testing is completed, and clarification is needed on location and distance calculation.
+* Lakshmi completed Issue 118 – Upload Identity Document and local testing. Frontend integration testing is pending.
+* Issues 187, 188, and 189 have been fixed and tested by Vishak.
+* New API tasks need to be confirmed and created before assigning developers.
+* Low team attendance and inactive volunteers were discussed.
+* Team members need to update GitHub issues and submit timesheets regularly.
+
+**Decisions**
+* A follow-up meeting will be scheduled for the Volunteers team at 9:00 AM PST.
+* Team members should attend meetings and provide regular task updates.
+* Pending frontend integration and testing should be completed.
+* Inactive volunteers and task progress will be reviewed.
+* New API tasks will be created after confirming requirements.
+
+**Next Steps**
+* Complete frontend integration testing for Issue 118.
+* Clarify the location and distance calculation requirements for Issue 22.
+* Follow up on AWS access and complete pending deployment work.
+* Coordinate with Jeevan and Rashmi regarding new API tasks.
+* Review volunteer attendance, timesheets, and GitHub progress.
+* Schedule the follow-up meeting and inform all team members.
+
 October 14th 2026 @4PM PST
 
 **Meeting Lead** :- Kalpana Santhanam
