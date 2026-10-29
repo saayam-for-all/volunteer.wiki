@@ -1,3 +1,45 @@
+October 26th 2026 @4PM PST
+
+**Meeting Lead** :- Kalpana Santhanam
+
+**Attendees** :- Bhumi Kakade, Hari Chandana Kasula, Likhita Satvik, Laxmi Hatte, Pranshu Swaroop, Akshaj, Sakshi Wadaskar, Sai Mani, Sushma Ravichandran, Shraddha Ghawate, Venkata Phanendra, Aditi, Rayyan Maindargi, Neel Suyog Harip
+
+**Agenda**
+* Review the progress of ongoing issues.
+* Discuss pending development and code reviews.
+* Review testing results and deployment status.
+* Identify blockers and dependencies.
+* Confirm next steps and deadlines.
+
+**Key Discussion Points**
+* Issue 198: Akshaj completed coding and needs to push the code. Pranshu will proceed with implementation after the code is available.
+* Issue 32: Akshaj was assigned the task of saving skills and incrementing results.
+* Issue 33: Sai Mani is assigned to the issue; further progress needs confirmation.
+* Issues 47 and 49: Lakshmi is addressing a PR build error for one issue. Coding for Issue 49 is complete, and code review is pending.
+* Lambda and Profile APIs: Satvik is investigating Lambda configuration and API errors. Frontend testing setup is also in progress.
+* Issue 120: Sakshi is investigating a PUT endpoint issue caused by a database schema/type mismatch. Confirmation from Rashmi is pending.
+* Image Upload: Sakshi's fix was deployed and successfully tested by QA.
+* BA Issue 65: Chandana is waiting for the test branch to merge into the development branch before integration.
+* BA Issue 22: Chandana is waiting for the required API from the Data Engineering team.
+* BA Issue 66: Sri Lakshmi reviewed the documentation; implementation is yet to begin.
+* Issue 56: Shradha completed regression testing and identified three bugs to document in the Web App repository.
+
+**Decisions**
+* Code changes must be pushed and reviewed before dependent work proceeds.
+* Identified bugs should be documented with expected results, actual results, and screenshots.
+* Pending API and branch dependencies must be followed up with the respective teams.
+* QA testing should proceed once the required fixes and builds are ready.
+
+**Next Steps**
+* Akshat to push the code for Issue 198, and Pranshu to continue the dependent work.
+* Lakshmi to resolve the PR build error and follow up on the pending code review.
+* Satvik to continue Lambda and Profile API troubleshooting and target completion by Thursday.
+* Sakshi to follow up with Rashmi regarding the Issue 120 schema mismatch.
+* Chandana to begin integration after the branch merge and follow up with Data Engineering for the required API.
+* Sri Lakshmi to begin implementation of BA Issue 66.
+* Shradha to document the three regression bugs for assignment and resolution.
+
+
 October 21st 2026 @4PM PST
 
 **Meeting Lead** :- Kalpana Santhanam
