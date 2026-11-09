@@ -1,3 +1,37 @@
+November 2nd 2026 @4PM PST
+
+**Meeting Lead** :- Kalpana Santhanam
+
+**Attendees** :- Bhumi Kakade, Likhita Satvik, Pranshu Swaroop, Sakshi Wadaskar, Aditi Sahu,Shivani Chouksey, Gayatri
+
+**Agenda**
+* Review ongoing development tasks and progress.
+* Discuss pending code reviews, testing, and deployments.
+* Review AWS Lambda and API Gateway integration.
+* Discuss onboarding progress and access requirements.
+* Assign new tasks and confirm deadlines.
+
+**Key Discussion Points**
+* Pranshu – Accept API: Backend implementation and local testing completed for accepted, requested, denied, and pending scenarios. PR review and further integration testing are pending.
+* Sakshi – Profile Preferences: Updated the GitHub status. Waiting for Rashmi to confirm the database design for additional preference fields.
+* Sathvik – API Gateway creation and end-to-end testing are pending.
+* Developers must document AWS endpoints, response details, and API calling instructions for frontend integration.
+
+**Decisions**
+* Backend APIs must be tested through AWS Lambda before being considered ready.
+* Frontend integration should be coordinated with Rashmi and the frontend team.
+* API documentation must be shared with frontend developers for integration.
+* AWS access requests should include all required permissions for Lambda and API Gateway.
+
+**Next Steps**
+* Pranshu to merge the PR into the test branch, complete thorough testing, coordinate frontend integration, and update GitHub.
+* Sakshi to follow up on the database design and deploy the pending fixes to Lambda.
+* Sathvik to complete API Gateway configuration and end-to-end testing, then push changes to the test branch.
+* Sathvik to review the latest database scripts and prepare API documentation.
+* Aditi to obtain the application properties file and complete local setup.
+* Gayatri to request the required GitHub and AWS permissions.
+
+
 October 26th 2026 @4PM PST
 
 **Meeting Lead** :- Kalpana Santhanam
