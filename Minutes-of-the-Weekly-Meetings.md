@@ -1,3 +1,36 @@
+November 9th & 12th 2026 @4pm pst
+
+**Meeting Lead** :- Kalpana Santhanam
+
+**Attendees** :- Bhumi Kakade, Likhita Sathvik, Pranshu Swaroop, Sakshi Wadaskar, Aditi Sahu, Gayatri, Sai Mani, Neel Harip, Laxmi Hatte, Neel Suyog
+
+**Agenda**
+* Review progress on ongoing development tasks.
+* Discuss pending AWS access, Lambda deployment, and API testing.
+* Review blockers and dependencies across teams.
+* Assign new tasks and prioritize pending MVP deliverables.
+* Track onboarding and developer availability.
+
+**Key Discussion Points**
+* Issue 214 – Neel: Local testing completed, but Postman API testing is pending. AWS access requested from Vijay. Asked to verify the API through Postman before proceeding with Lambda deployment.
+* Profile Availability API – Neel: Availability API was tested by Rashmi. Further verification and deployment activities are pending. (ETA this week)
+* Sai Mani: Working on BA Issue 33. API implementation and local testing completed. AWS permissions are pending before deployment. Clarification of the API scope and documentation was requested.
+* Sathvik: Asked to review existing PR, understand the implementation, and perform testing. (ETA this week)
+* Issues 74 and 118 – Lakshmi: AWS Lambda access received. Deployment and testing are pending. (ETA this week)
+* Accept and Deny APIs – Pranshu: Backend implementation and initial testing completed. Frontend integration is pending. Lead volunteer assignment must be handled through the existing Request Service endpoint.
+* Issue 120 – Sakshi: Two additional fields for emergency notifications and communication preferences require database changes. Waiting for confirmation from the DB team.
+* Aditi: GitHub and AWS access received; available for new task assignments.
+* Gayatri: Local setup and required access completed; available for new tasks.
+
+**Decisions**
+* Developers must regularly update their progress and implementation details in GitHub.
+* API functionality must be verified locally and through Postman before AWS deployment.
+* Backend endpoints and Lambda deployment should be completed before frontend integration.
+* Database-related dependencies must be followed up with the DB project manager.
+* Current MVP tasks are high priority and should be completed before the upcoming holidays.
+* Developers must communicate delays and meet their committed deadlines.
+
+
 November 2nd 2026 @4PM PST
 
 **Meeting Lead** :- Kalpana Santhanam
