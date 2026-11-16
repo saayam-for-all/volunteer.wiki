@@ -1,15 +1,15 @@
 November 12th 2026
 Update on tasks
 
-Gayatri - Completed local setup and received GitHub and AWS access. Ready for new tasks.
-Aditi - Completed local setup and received GitHub and AWS access. Ready for new tasks.
-Sai Mani - BA#33 - AWS permissions pending. Needs to update GitHub and create PR.
-Neel Harip - AWS access received. Preparing to set up and resolve the API deployment issue.(ETA Last week)
-Laxmi Hatte - #47 & #49 - AWS Lambda access received. Implementation awaiting deployment. (ETA Last week)
-Pranshu #198 - Both implementations merged into test branch. Local testing completed successfully. Frontend integration not completed.
-Sakshi #120 - Main implementation completed. Emergency notification and communication preference fields still need database mapping.
-Sathvik #43- Updated plural names. Run DDL scripts, API's working and lambda also created (ETA last week)
-Sathvik #41 - Check for volunteer match code and how many API's in this task
+* Gayatri - Completed local setup and received GitHub and AWS access. Ready for new tasks.
+* Aditi - Completed local setup and received GitHub and AWS access. Ready for new tasks.
+* Sai Mani - BA#33 - AWS permissions pending. Needs to update GitHub and create PR.
+* Neel Harip - AWS access received. Preparing to set up and resolve the API deployment issue.(ETA Last week)
+* Laxmi Hatte - #47 & #49 - AWS Lambda access received. Implementation awaiting deployment. (ETA Last week)
+* Pranshu #198 - Both implementations merged into test branch. Local testing completed successfully. Frontend integration not completed.
+* Sakshi #120 - Main implementation completed. Emergency notification and communication preference fields still need database mapping.
+* Sathvik #43- Updated plural names. Run DDL scripts, API's working and lambda also created (ETA last week)
+* Sathvik #41 - Check for volunteer match code and how many API's in this task
 
 
 
