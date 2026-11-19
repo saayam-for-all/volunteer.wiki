@@ -1,3 +1,30 @@
+November 16th 2026 @4pm PST
+**Meeting Lead** :- Kalpana Santhanam
+
+**Attendees** :- Bhumi Kakade, Likhita Sathvik, Sakshi Wadaskar, Aditi Sahu, Laxmi Hatte, Neel Suyog, Akshaj, Sushma
+
+**Agenda**
+* Review developer progress and current task status.
+* Discuss pending AWS access and database dependencies.
+* Review high-priority issues and expected completion timelines.
+* Confirm upcoming team scrum attendance.
+
+**Key Discussion Points**
+* Neel – BA Issue 51 / Issue 214: Working on both issues. Waiting for clarification from Kalpana on two questions before proceeding and raising a PR.
+* Sakshi – Issue 120: Profile preference page implementation is completed and deployed, including Lambda and API. Waiting for database team confirmation on adding two additional fields.
+* Aditi: Completed onboarding and is waiting for a new task assignment.
+* Laxmi : Code pushed to the test branch and tested. Lambda access received, but API Gateway permissions are still pending. Deployment and configuration remain.
+* Akshaj: #31 - Needs to review the existing Lambda, upload the JAR, and test it. #198 - Database implementation is complete. Both developers will finish the remaining changes and complete testing this week. (ETA this week)
+* Sathvik - Language field changes and DDL verification are completed. A user ID data-type mismatch has appeared and requires further discussion. Testing is pending due to database dependencies and missing AWS access for SQS/S3. This issue was identified as high priority.
+* Sushma: Continuing Lambda learning. A new task is yet to be assigned.
+
+**Decisions**
+* Issue 40 (Volunteer Matching) is a high-priority task and should be completed before Thanksgiving.
+* Satvik will focus on Issue 40 before continuing further work on Issue 43.
+* Developers should complete testing and update their task progress.
+* Attendance at the Friday team scrum call is mandatory.
+
+
 November 12th 2026
 Update on tasks
 
@@ -10,7 +37,6 @@ Update on tasks
 * Sakshi #120 - Main implementation completed. Emergency notification and communication preference fields still need database mapping.
 * Sathvik #43- Updated plural names. Run DDL scripts, API's working and lambda also created (ETA last week)
 * Sathvik #41 - Check for volunteer match code and how many API's in this task
-
 
 
 November 9th & 12th 2026 @4pm pst
