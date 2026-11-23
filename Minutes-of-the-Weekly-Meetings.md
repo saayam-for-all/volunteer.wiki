@@ -1,3 +1,18 @@
+November 19th 2026 @4pm PST
+**Meeting Lead** :- Kalpana Santhanam
+
+**Attendees** :- Bhumi Kakade, Likhita Sathvik, Sakshi Wadaskar, Aditi Sahu, Laxmi Hatte, Sushma, Pranshu Swaroop, Shraddha, Sai Mani
+
+**Key Discussion Points**
+* Sakshi – Issue 120: Contacted Srishti from the database team to discuss adding two additional communication preference fields. Needs to coordinate with the database developer to finalize the database changes. 
+* Aditi – Issue 66: Reviewed the BRD and test site to understand the requirements. 
+* Sathvik – Issue 43: Will create a separate subtask linked to Issue 43 for the additional database and handler changes, create a new branch, and document the work. 
+* Sathvik - Issue 40: Remote volunteer category matching is implemented, but category hierarchy is not yet supported. Compare the old BRD, new BRD, and existing code, and document the gaps and additional features.
+* Laxmi – BA Issue 47 / Issue 49: Identity Document API for Issue 47 was deployed to the Dev environment, and Lambda deployment was completed. Authenticated end-to-end testing using a real login is pending, followed by frontend integration. Issue 49 deployment is also pending, with a target of the end of the weekend.
+* Pranshu – Issue 198: PR was merged, and local testing confirmed that the first volunteer can accept a request while another volunteer receives a conflict response. Further clarification is needed regarding the requester ID, followed by Lambda deployment and integration with the volunteer assignment endpoint.
+
+
+
 November 16th 2026 @4pm PST
 **Meeting Lead** :- Kalpana Santhanam
 
