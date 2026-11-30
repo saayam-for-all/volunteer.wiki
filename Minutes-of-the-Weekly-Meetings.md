@@ -1,3 +1,22 @@
+November 23rd 2026 @4pm PST
+**Meeting Lead** :- Kalpana Santhanam
+
+**Attendees** :- Bhumi Kakade, Likhita Sathvik, Aditi Sahu, Sushma, Shraddha, Neel Harip, Akshaj
+
+**Agenda**
+* Review current progress on BA and microservice issues.
+* Discuss pending API changes, testing, and integrations.
+* Review MVP priorities and task assignments.
+* Identify blockers and next steps.
+
+**Key Discussion Points**
+* Neel - Implemented requested changes, including overnight slots, and raised a PR. Asked to post the remaining clarification questions in the BA Issue 51 GitHub thread, tagging Rashmi.
+* Akshaj - Completed implementation and raised the PR. Database-related testing for the Accept/Deny implementation is still pending. Akshaj agreed to proceed once the database PR is merged.
+* Shraddha - Assigned to test the existing Zoom functionality developed by a previous developer.
+* Sathvik - Discussed changing the country field to use country codes instead of country names. After changes, merge into the test branch, update Lambda, redeploy the API, and inform Rashmi.
+* BA 40 - Documentation has been shared and reviewed. Further updates are pending until the implementation requirements and final BRD are confirmed.
+
+
 November 19th 2026 @4pm PST
 **Meeting Lead** :- Kalpana Santhanam
 
