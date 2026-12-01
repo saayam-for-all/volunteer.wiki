@@ -1,3 +1,18 @@
+November 30th 2026 @4pm PST
+**Meeting Lead** :- Kalpana Santhanam
+
+**Attendees** :- Bhumi Kakade, Sathvik, Sushma, Shraddha, Neel Harip, Pranshu, Shraddha, Laxmi, Sakshi, Arya Monani
+
+**Key discussion points**
+* Pranshu: Tested database changes locally and is working on completing Accept/Deny API integration.
+* Satvik: Completed language changes and authorization updates; awaiting clarification on country and state code changes.
+* Lakshmi: Working on Organization Details and Identity Document Upload; awaiting database changes and volunteer account access for testing.
+* Sushma: Working on Issue 20 backend changes and resolving PR merge conflicts.
+* Sakshi: Following up with the database team for additional primary and secondary information fields.
+* Neel: Completed backend work for BA Issue 51; reviewing BA Issues 39 and 41 for upcoming tasks.
+* Shraddha: Testing Zoom functionality and updating outdated code to match the latest database changes.
+
+
 November 23rd 2026 @4pm PST
 **Meeting Lead** :- Kalpana Santhanam
 
